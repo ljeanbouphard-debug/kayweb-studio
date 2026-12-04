@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excellence Caribbean Cuisine — Caribbean Food in Olney, Philadelphia</title>
+<meta name="description" content="Excellence Caribbean Cuisine — Haitian and Jamaican plates, griot fritay and whole red snapper at 5546 N 5th St, Philadelphia. Open 7 days, Fri & Sat until 2 AM. Call (215) 716-7899.">
+<style>
+  :root{
+    --cream:#fdf9ee; --paper:#f6ead0; --ink:#26301c; --muted:#77683f;
+    --gold:#d9970d; --gold-dark:#a86e02; --green:#1e4634; --green-dark:#143527; --red:#b3352b; --line:#ecd9ac;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+  a{color:var(--green)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .topbar{background:var(--green-dark);color:#f7ecd2;font-size:.86rem;padding:8px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .topbar a{color:#ffd34d;text-decoration:none;font-weight:700}
+  header.hero{background:linear-gradient(140deg,#e6ac14 0%,var(--gold) 55%,#c07f02 100%);color:var(--ink);padding:44px 0 48px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+  .kicker{color:#7c1f18;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:2.7rem;line-height:1.12;margin:10px 0 12px;font-weight:700}
+  .hero p.lede{font-size:1.13rem;color:#3d3418;max-width:34rem}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:1rem}
+  .btn-call{background:var(--green);color:#fdf9ee}
+  .btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+  .facts{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+  .fact{background:rgba(38,48,28,.10);border:1px solid rgba(38,48,28,.35);padding:7px 13px;border-radius:999px;font-size:.9rem;color:var(--ink)}
+  .fact b{color:#7c1f18}
+  .hero-photo{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(90,60,0,.35);line-height:0}
+  .hero-photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:50% 55%;display:block}
+  .hero-photo figcaption{line-height:1.45;font-size:.88rem;color:var(--muted);padding:10px 14px}
+  section{padding:44px 0}
+  section.alt{background:var(--paper)}
+  h2{font-size:1.9rem;margin-bottom:8px}
+  .sub{color:var(--muted);max-width:44rem;margin-bottom:24px}
+  .about p{max-width:46rem;margin-bottom:14px;font-size:1.05rem}
+  .about .taste{font-family:Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--green)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .card .pad{padding:20px}
+  .card h3{font-size:1.25rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.96rem}
+  .card .price{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;color:var(--gold-dark);margin-bottom:8px}
+  .card .tag{display:inline-block;background:#fdeec9;color:#7a5200;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px}
+  .menu-group{margin-bottom:30px}
+  .menu-group h3{font-size:1.25rem;border-bottom:2px solid var(--red);padding-bottom:6px;margin-bottom:6px}
+  .menu-group .note{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .item{padding:6px 0;display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+  .item .name{font-weight:600}
+  .item .sizes{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .item .cost{font-weight:700;color:var(--gold-dark);white-space:nowrap}
+  .photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px;align-items:start}
+  .photos figure{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);line-height:0}
+  .photos img{width:100%;height:auto;display:block}
+  .photos figcaption{line-height:1.4;font-size:.9rem;color:var(--muted);padding:10px 14px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.93rem}
+  blockquote.review{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:24px;max-width:46rem}
+  blockquote.review p{font-family:Georgia,serif;font-size:1.3rem;line-height:1.45}
+  blockquote.review cite{display:block;margin-top:12px;font-style:normal;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.95rem;color:var(--muted)}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .vcard h3{font-size:1.2rem;margin-bottom:10px}
+  table.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+  table.hours td{padding:5px 0;border-bottom:1px solid var(--line)}
+  table.hours td:last-child{text-align:right;font-weight:600}
+  table.hours tr:last-child td{border-bottom:none}
+  .big-phone{font-size:1.5rem;font-weight:800;color:var(--green);text-decoration:none}
+  footer{background:var(--green-dark);color:#e9dcbc;padding:28px 0;font-size:.9rem}
+  footer a{color:#ffd34d}
+  .callbar{display:none}
+  @media (max-width:760px){
+    h1{font-size:2.1rem}
+    .hero-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    .photos{grid-template-columns:1fr}
+    .hero-photo img{aspect-ratio:4/3}
+    .menu-grid,.visit{grid-template-columns:1fr}
+    .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--green-dark);padding:10px 14px;gap:10px;z-index:50}
+    .callbar a{flex:1;text-align:center;background:var(--gold);color:var(--ink);font-weight:800;padding:12px;border-radius:8px;text-decoration:none}
+    body{padding-bottom:64px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Excellence Caribbean Cuisine · 5546 N 5th St, Philadelphia</span>
+  <a href="tel:+12157167899">Call (215) 716-7899</a>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">Caribbean restaurant · Olney, Philadelphia</div>
+      <h1>Excellence Caribbean Cuisine</h1>
+      <p class="lede">Haitian and Jamaican plates on North 5th Street — goat in sauce, legim, griot fritay and whole fried snapper, plus Fritay Friday nights with live music.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+12157167899">Call the restaurant</a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+      <div class="facts">
+        <span class="fact"><b>★★★★</b> 4.8 on DoorDash</span>
+        <span class="fact">Open 7 days a week</span>
+        <span class="fact">Fri &amp; Sat until 2 AM</span>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="photos/goat-in-sauce.jpg" alt="Goat in Sauce at Excellence Caribbean Cuisine — goat in sauce with rice and peas and steamed cabbage on a plate">
+      <figcaption>Goat in Sauce — first on the Most Ordered list on the restaurant's DoorDash page, served with rice &amp; peas and cabbage.</figcaption>
+    </figure>
+  </div>
+</div></header>
+
+<section><div class="wrap about">
+  <h2>Come experience excellence!</h2>
+  <p>Excellence Caribbean Cuisine is a Caribbean restaurant on North 5th Street in Olney. The menu crosses the islands: Haitian legim and griot fritay, Jamaican jerk chicken and beef patties, oxtail, curry shrimp, and whole red snapper, fried or steamed.</p>
+  <p>As they say: "Great food • Great vibes • Warm hospitality."</p>
+  <p class="taste">A DoorDash customer who ordered the legim puts it shorter: "Legim (legume) FIRE! Lots of fflavor. Good texture. They know what they doing!"</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>The ones people order</h2>
+  <p class="sub">The three dishes DoorDash names as this restaurant's most popular.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="pad">
+        <span class="tag">MOST ORDERED ON DOORDASH</span>
+        <h3>Goat in Sauce</h3>
+        <p class="price">$23.99</p>
+        <p>The dish DoorDash names first when people ask what to order here.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <span class="tag">FROM THEIR DOORDASH PAGE</span>
+        <h3>Legim (legume)</h3>
+        <p class="price">$23.99</p>
+        <p>One of the three dishes DoorDash lists as the restaurant's most popular.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <span class="tag">FROM THEIR DOORDASH PAGE</span>
+        <h3>Griot Fritay (Fried Pork)</h3>
+        <p class="price">$19.65</p>
+        <p>Fried pork, fritay style — and one of the three most-ordered dishes on their page.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <h2>The menu</h2>
+  <p class="sub">From the restaurant's own DoorDash page, where the prices are set by the restaurant itself. Call (215) 716-7899 to order ahead for pickup.</p>
+
+  <div class="menu-group">
+    <h3>Most ordered</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Goat in Sauce</span><span class="cost">$23.99</span></div>
+      <div class="item"><span class="name">Legim (legume)</span><span class="cost">$23.99</span></div>
+      <div class="item"><span class="name">Griot Fritay (Fried Pork)</span><span class="cost">$19.65</span></div>
+      <div class="item"><span class="name">Fried Red Snapper (Whole)</span><span class="cost">$39.25</span></div>
+      <div class="item"><span class="name">Fried Griot (Fried Pork)</span><span class="cost">$18.55</span></div>
+      <div class="item"><span class="name">Jerk Chicken</span><span class="cost">$18.55</span></div>
+      <div class="item"><span class="name">Oxtail</span><span class="cost">$30.55</span></div>
+      <div class="item"><span class="name">Jerk Pork</span><span class="cost">$19.65</span></div>
+      <div class="item"><span class="name">Brown Stew Chicken</span><span class="cost">$18.55</span></div>
+      <div class="item"><span class="name">Jamaican Beef Patty</span><span class="cost">$3.29</span></div>
+      <div class="item"><span class="name">Kola Champagne</span><span class="cost">$3.85</span></div>
+      <div class="item"><span class="name">Sweet Plantains Side</span><span class="cost">$6.55</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Appetizers</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Jamaican Beef Patty</span><span class="cost">$3.29</span></div>
+      <div class="item"><span class="name">Jerk Chicken Egg Roll</span><span class="cost">$5.45</span></div>
+      <div class="item"><span class="name">Akra (5pc)</span><span class="cost">$9.85</span></div>
+      <div class="item"><span class="name">Jerk Chicken Wings (5 wings)</span><span class="cost">$10.90</span></div>
+      <div class="item"><span class="name">Plaintain Cups</span><span class="cost">$10.90</span></div>
+      <div class="item"><span class="name">Soup Saturday Only</span><span class="cost">$16.35</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Specials</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Jerk Chicken Martini</span><span class="cost">$21.80</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Entrees</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Fried Whiting Fish (3 Pieces)</span><span class="cost">$17.45</span></div>
+      <div class="item"><span class="name">Veggie Cook-Up (Vegetarian)</span><span class="cost">$17.45</span></div>
+      <div class="item"><span class="name">Brown Stew Chicken</span><span class="cost">$18.55</span></div>
+      <div class="item"><span class="name">Curry Chicken</span><span class="cost">$18.55</span></div>
+      <div class="item"><span class="name">Fried Griot (Fried Pork)</span><span class="cost">$18.55</span></div>
+      <div class="item"><span class="name">Jerk Chicken</span><span class="cost">$18.55</span></div>
+      <div class="item"><span class="name">Curry Chickpea (No Meat)</span><span class="cost">$19.65</span></div>
+      <div class="item"><span class="name">Jerk Pork</span><span class="cost">$19.65</span></div>
+      <div class="item"><span class="name">Fried Turkey</span><span class="cost">$21.80</span></div>
+      <div class="item"><span class="name">Goat in Sauce</span><span class="cost">$23.99</span></div>
+      <div class="item"><span class="name">Legim (legume)</span><span class="cost">$23.99</span></div>
+      <div class="item"><span class="name">Curry Salmon</span><span class="cost">$27.25</span></div>
+      <div class="item"><span class="name">Curry Shrimp</span><span class="cost">$27.25</span></div>
+      <div class="item"><span class="name">Grilled Salmon</span><span class="cost">$27.25</span></div>
+      <div class="item"><span class="name">Jerk Salmon</span><span class="cost">$27.25</span></div>
+      <div class="item"><span class="name">Oxtail</span><span class="cost">$30.55</span></div>
+      <div class="item"><span class="name">Fried Red Snapper (Whole)</span><span class="cost">$39.25</span></div>
+      <div class="item"><span class="name">Steamed Red Snapper</span><span class="cost">$41.45</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Fritay</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Griot Fritay (Fried Pork)</span><span class="cost">$19.65</span></div>
+      <div class="item"><span class="name">Turkey Fritay</span><span class="cost">$22.89</span></div>
+      <div class="item"><span class="name">Red Snapper Fritat</span><span class="cost">$40.35</span></div>
+      <div class="item"><span class="name">Fish in Sauce Fritay</span><span class="cost">$43.60</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Sides</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Fries</span><span class="cost">$5.45</span></div>
+      <div class="item"><span class="name">Sweet Plantains Side</span><span class="cost">$6.55</span></div>
+      <div class="item"><span class="name">Green Plantains Side</span><span class="cost">$6.55</span></div>
+      <div class="item"><span class="name">Collard Greens Side</span><span class="cost">$6.55</span></div>
+      <div class="item"><span class="name">Marinade (5pc)</span><span class="cost">$6.55</span></div>
+      <div class="item"><span class="name">Steamed Rice. (Side)</span><span class="cost">$8.75</span></div>
+      <div class="item"><span class="name">Rice &amp; Peas. (Side)</span><span class="cost">$8.75</span></div>
+      <div class="item"><span class="name">Side Of Black Rice (Diri Djon Djon)</span><span class="cost">$8.75</span></div>
+      <div class="item"><span class="name">Akra (5pc)</span><span class="cost">$9.85</span></div>
+      <div class="item"><span class="name">Mac &amp; cheese Side</span><span class="cost">$10.90</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Drinks</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Water</span><span class="cost">$2.19</span></div>
+      <div class="item"><span class="name">Can Soda</span><span class="cost">$2.75</span></div>
+      <div class="item"><span class="name">Excellence Dragon Fruit Lemonade</span><span class="cost">$3.29</span></div>
+      <div class="item"><span class="name">Excellence Strawberry Lemonade</span><span class="cost">$3.29</span></div>
+      <div class="item"><span class="name">Ginger Beer Soda</span><span class="cost">$3.85</span></div>
+      <div class="item"><span class="name">Kola Champagne</span><span class="cost">$3.85</span></div>
+      <div class="item"><span class="name">Excellence Sorrel</span><span class="cost">$4.39</span></div>
+      <div class="item"><span class="name">Excellence Ginger Beer Juice</span><span class="cost">$4.39</span></div>
+      <div class="item"><span class="name">Red Bull</span><span class="cost">$4.39</span></div>
+      <div class="item"><span class="name">Saratoga 28oz Water</span><span class="cost">$6.55</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Desserts</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Jamaican Sweet Potato Pudding</span><span class="cost">$5.45</span></div>
+      <div class="item"><span class="name">Jamaican Black Cake</span><span class="cost">$6.55</span></div>
+    </div>
+  </div>
+
+  <div class="chips" style="margin-top:6px">
+    <span class="chip">Dine-in and takeout</span>
+    <span class="chip">Pickup &amp; delivery on DoorDash and Uber Eats</span>
+    <span class="chip">Open 7 days a week</span>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Fritay Friday Night</h2>
+  <p class="sub">The restaurant's own Friday-night party, from their flyers.</p>
+  <p style="max-width:46rem;margin-bottom:16px;font-size:1.05rem">Every Friday night, Excellence turns up: live music and DJs, a room full of fritay, and BYOB for $15. Their flyer says it best: "Friday night. Island style." — "Come hungry. Leave with a rhythm."</p>
+  <div class="chips" style="margin-bottom:22px">
+    <span class="chip">Live music &amp; DJs</span>
+    <span class="chip">BYOB $15</span>
+    <span class="chip">Good food • Good vibes • Good music</span>
+  </div>
+  <a class="btn" href="https://www.instagram.com/excellencecaribbeancuisine" style="background:var(--green);color:#fdf9ee">Excellence on Instagram</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>See the food</h2>
+  <p class="sub">Photos from the restaurant's own DoorDash page.</p>
+  <div class="photos">
+    <figure><img src="photos/griot-fritay.jpg" alt="Griot Fritay at Excellence Caribbean Cuisine — fried pork and pressed plantains on a plate"><figcaption>Griot Fritay — fried pork with pressed plantains, from their DoorDash page.</figcaption></figure>
+    <figure><img src="photos/fried-red-snapper.jpg" alt="Fried Red Snapper (Whole) at Excellence Caribbean Cuisine — a whole fried fish with black rice, plantains, pikliz and salad"><figcaption>Fried Red Snapper (Whole) — with black rice, plantains, pikliz and salad.</figcaption></figure>
+    <figure><img src="photos/legim.jpg" alt="Legim (legume) at Excellence Caribbean Cuisine — legume with white rice, sauce and plantains"><figcaption>Legim (legume), with white rice and plantains.</figcaption></figure>
+    <figure><img src="photos/plantain-cups.jpg" alt="Plaintain Cups at Excellence Caribbean Cuisine — fried plantain cups filled with shrimp, peppers and onions"><figcaption>Plaintain Cups — filled with shrimp, peppers and onions.</figcaption></figure>
+  </div>
+  <a class="btn" href="https://www.doordash.com/sdl/store/Excellence-Caribbean-Cuisine-Philadelphia-50366512/" style="background:var(--green);color:#fdf9ee">Excellence Caribbean Cuisine on DoorDash</a>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>What people say</h2>
+  <p class="sub">One of the restaurant's reviewers, word for word:</p>
+  <blockquote class="review">
+    <p>"The food was fresh for it to be this late. delicious. Oh my God, I was definitely surprised.. in good before I go to sleep, definitely putting a heart on this. One of my favorites"</p>
+    <cite>— Jeff L, on DoorDash</cite>
+  </blockquote>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Visit</h2>
+  <div class="visit">
+    <div class="vcard">
+      <h3>Find us</h3>
+      <p>5546 N 5th St<br>Philadelphia, PA 19120</p>
+      <p style="margin-top:12px"><a class="big-phone" href="tel:+12157167899">(215) 716-7899</a></p>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Excellence+Caribbean+Cuisine+5546+N+5th+St+Philadelphia+PA+19120">Get directions →</a></p>
+    </div>
+    <div class="vcard">
+      <h3>Hours</h3>
+      <table class="hours">
+        <tr><td>Monday – Thursday</td><td>11:00 AM – 11:00 PM</td></tr>
+        <tr><td>Friday – Saturday</td><td>11:00 AM – 2:00 AM</td></tr>
+        <tr><td>Sunday</td><td>11:00 AM – 11:00 PM</td></tr>
+      </table>
+      <p style="margin-top:12px;color:var(--muted)">Hours from the restaurant's own Instagram. Open 7 days a week.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Free preview page built by KayWeb Studio for Excellence Caribbean Cuisine — for review by the business. Not yet the restaurant's official website.</p>
+  <p style="margin-top:8px">Questions about this preview: <a href="mailto:studiokayweb@gmail.com">studiokayweb@gmail.com</a></p>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+12157167899">Call the restaurant</a>
+</div>
+
+</body>
+</html>
