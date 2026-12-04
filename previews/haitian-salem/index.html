@@ -34,6 +34,7 @@
   .fact{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:7px 13px;border-radius:999px;font-size:.9rem;color:#fff}
   .fact b{color:#ffd98a}
   .hero-card{border-radius:14px;overflow:hidden;background:#fdfaf2;border:1px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.35);color:var(--ink)}
+  .hero-card .photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 0}
   .hero-card .inner{padding:30px 28px 26px;text-align:center}
   .hero-card .ring{width:74px;height:74px;margin:0 auto 14px;border:3px solid var(--gold);border-radius:50%;position:relative;background:#fff}
   .hero-card .ring:before,.hero-card .ring:after{content:"";position:absolute;background:var(--red);left:50%;top:50%}
@@ -49,6 +50,10 @@
   h2{font-size:1.9rem;margin-bottom:8px}
   .sub{color:var(--muted);max-width:44rem;margin-bottom:24px}
   .about p{max-width:46rem;margin-bottom:14px;font-size:1.05rem}
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:start}
+  .about-photo{margin:0}
+  .about-photo img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--gold);box-shadow:0 8px 22px rgba(42,33,24,.18)}
+  .about-photo figcaption{font-size:.88rem;color:var(--muted);margin-top:10px;text-align:center}
   .verse{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:38px 0;text-align:center}
   .verse blockquote{font-family:Georgia,"Times New Roman",serif;font-size:1.5rem;line-height:1.45;color:var(--red-dark);max-width:44rem;margin:0 auto}
   .verse cite{display:block;margin-top:12px;font-style:normal;font-weight:700;color:var(--gold);letter-spacing:.08em;font-size:.9rem}
@@ -76,6 +81,7 @@
   @media (max-width:760px){
     h1{font-size:2.05rem}
     .hero-grid{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
     .cards,.times,.visit{grid-template-columns:1fr}
     .verse blockquote{font-size:1.25rem}
     .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--red-dark);padding:10px 14px;gap:10px;z-index:50}
@@ -109,6 +115,7 @@
       </div>
     </div>
     <figure class="hero-card">
+      <img class="photo" src="photos/church.jpg" alt="The stone front of Haitian Salem Baptist Church, with the church's banner naming Rev. Jean E. Louis Jean, Pastor">
       <div class="inner">
         <div class="ring" aria-hidden="true"></div>
         <div class="churchname">HAITIAN SALEM<br>BAPTIST CHURCH</div>
@@ -130,8 +137,16 @@
 
 <section><div class="wrap about">
   <h2>A Haitian congregation in Oak Lane</h2>
-  <p>Haitian Salem Baptist Church meets at 743 East Oak Lane in Philadelphia. The church is led by its pastor, Rev. Jean E. Louis Jean — his name is on the banner outside the church building, alongside the church's phone number, (267) 368-8457.</p>
-  <p>In June 2026 the congregation celebrated its 17th anniversary — in the words of its own anniversary flyer, a celebration of God's faithfulness over the years. The church is a registered 501(c)(3) nonprofit organization.</p>
+  <div class="about-grid">
+    <div>
+      <p>Haitian Salem Baptist Church meets at 743 East Oak Lane in Philadelphia. The church is led by its pastor, Rev. Jean E. Louis Jean — his name is on the banner outside the church building, alongside the church's phone number, (267) 368-8457.</p>
+      <p>In June 2026 the congregation celebrated its 17th anniversary — in the words of its own anniversary flyer, a celebration of God's faithfulness over the years. The church is a registered 501(c)(3) nonprofit organization.</p>
+    </div>
+    <figure class="about-photo">
+      <img src="photos/church.jpg" alt="The stone front of Haitian Salem Baptist Church, with the church's banner naming Rev. Jean E. Louis Jean, Pastor">
+      <figcaption>The church's banner on the stone front of the building.</figcaption>
+    </figure>
+  </div>
 </div></section>
 
 <section class="alt"><div class="wrap">
