@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paris Bakery and Deli — North 5th Street, Philadelphia</title>
+<meta name="description" content="Paris Bakery and Deli — independently owned bakery at 6773 N 5th St, Philadelphia. Cakes, pastries, lattes, real fruit smoothies and fresh sandwiches, baked every day. Open 7 days, 7 AM – 8 PM. Call (215) 276-2000.">
+<style>
+  :root{
+    --cream:#faf6ec; --paper:#f3ecd9; --ink:#25313a; --muted:#5f6a72;
+    --navy:#173a5e; --navy-dark:#10293f; --gold:#d9a514; --line:#e2d9c2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+  a{color:var(--navy-dark)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .topbar{background:var(--navy-dark);color:#f5efdd;font-size:.86rem;padding:8px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .topbar a{color:#ffd94d;text-decoration:none;font-weight:700}
+  header.hero{background:var(--navy);color:#fff;padding:44px 0 48px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+  .kicker{color:#ffd94d;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:2.7rem;line-height:1.12;margin:10px 0 12px;font-weight:700}
+  .hero p.lede{font-size:1.13rem;color:#e8eef4;max-width:34rem}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:1rem}
+  .btn-call{background:#ffd94d;color:#25313a}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .facts{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+  .fact{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:999px;font-size:.9rem;color:#fff}
+  .fact b{color:#ffd94d}
+  .window-card{background:#fff;border-radius:14px;padding:28px 28px 24px;color:var(--ink);box-shadow:0 10px 30px rgba(10,30,50,.25)}
+  .window-card .wc-title{font-family:Georgia,serif;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:14px}
+  .window-card ul{list-style:none}
+  .window-card li{font-family:Georgia,serif;font-size:1.28rem;padding:9px 0;border-bottom:1px solid var(--line)}
+  .window-card li:last-child{border-bottom:none}
+  .window-card .open-pill{display:inline-block;margin-top:16px;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:4px 16px;font-weight:800;letter-spacing:.22em;font-size:.8rem}
+  .window-card .wc-note{margin-top:12px;color:var(--muted);font-size:.88rem}
+  section{padding:44px 0}
+  section.alt{background:var(--paper)}
+  h2{font-size:1.9rem;margin-bottom:8px}
+  .sub{color:var(--muted);max-width:44rem;margin-bottom:24px}
+  .about p{max-width:46rem;margin-bottom:14px;font-size:1.05rem}
+  .about .taste{font-family:Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--navy-dark)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:20px}
+  .card h3{font-size:1.25rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.96rem}
+  .card .tag{display:inline-block;background:#fdf3d0;color:#7a5b00;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px}
+  .menu-group{margin-bottom:30px}
+  .menu-group h3{font-size:1.25rem;border-bottom:2px solid var(--gold);padding-bottom:6px;margin-bottom:6px}
+  .menu-group .note{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .item{padding:6px 0}
+  .item .name{font-weight:600}
+  .item .sizes{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.93rem}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .vcard h3{font-size:1.2rem;margin-bottom:10px}
+  table.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+  table.hours td{padding:5px 0;border-bottom:1px solid var(--line)}
+  table.hours td:last-child{text-align:right;font-weight:600}
+  table.hours tr:last-child td{border-bottom:none}
+  .big-phone{font-size:1.5rem;font-weight:800;color:var(--navy-dark);text-decoration:none}
+  footer{background:var(--navy-dark);color:#ccd6de;padding:28px 0;font-size:.9rem}
+  footer a{color:#ffd94d}
+  .callbar{display:none}
+  @media (max-width:760px){
+    h1{font-size:2.1rem}
+    .hero-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    .menu-grid,.visit{grid-template-columns:1fr}
+    .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--navy-dark);padding:10px 14px;gap:10px;z-index:50}
+    .callbar a{flex:1;text-align:center;background:#ffd94d;color:#25313a;font-weight:800;padding:12px;border-radius:8px;text-decoration:none}
+    body{padding-bottom:64px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Paris Bakery and Deli · 6773 N 5th St, Philadelphia</span>
+  <a href="tel:+12152762000">Call (215) 276-2000</a>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">Bakery &amp; deli · North 5th Street</div>
+      <h1>Paris Bakery and Deli</h1>
+      <p class="lede">Cakes, pastries, lattes, smoothies and fresh sandwiches — made in the shop every day, in North Philadelphia.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+12152762000">Call the bakery</a>
+        <a class="btn btn-ghost" href="#menu">See what's baking</a>
+      </div>
+      <div class="facts">
+        <span class="fact"><b>★★★★★</b> 4.8 on Google</span>
+        <span class="fact">Open every day · 7 AM – 8 PM</span>
+        <span class="fact">Independently owned</span>
+      </div>
+    </div>
+    <div class="window-card">
+      <div class="wc-title">From the shop window</div>
+      <ul>
+        <li>Baked Goods Everyday</li>
+        <li>Coffee &amp; Latte &amp; Frappe</li>
+        <li>Cake &amp; Dessert</li>
+        <li>Fresh Sandwich</li>
+      </ul>
+      <span class="open-pill">OPEN</span>
+      <p class="wc-note">The words on the front windows at 6773 N 5th St.</p>
+    </div>
+  </div>
+</div></header>
+
+<section><div class="wrap about">
+  <h2>Independently owned, and proud of it</h2>
+  <p>Paris Bakery and Deli is a small, independently owned bakery on North 5th Street in North Philadelphia. The case holds breads, pastries and cookies, cakes topped with fresh fruit, and smoothies made with real fruit.</p>
+  <p>They say it themselves on their Instagram: the bakery is not part of the Paris Baguette franchise, and it isn't inside H Mart. It's its own local shop — and it posts what comes out of the oven on Instagram.</p>
+  <p class="taste">"Freshly baked everyday" — the words on their window.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>A few favorites</h2>
+  <p class="sub">The things they post about most.</p>
+  <div class="cards">
+    <div class="card">
+      <span class="tag">FROM THEIR INSTAGRAM</span>
+      <h3>Strawberry Shortcake</h3>
+      <p>Covered in whipped cream, with fresh strawberries, kiwi and mandarin on top — the cake in their strawberry shortcake post.</p>
+    </div>
+    <div class="card">
+      <span class="tag">FROM THEIR INSTAGRAM</span>
+      <h3>Coffee Lyonnaise</h3>
+      <p>Coffee, almond flour, and a butter cream filling — their own description of this packaged cookie, from their post.</p>
+    </div>
+    <div class="card">
+      <span class="tag">FROM THEIR INSTAGRAM</span>
+      <h3>Red Bean Bingsu</h3>
+      <p>Korean shaved ice with red bean and fruits — their words for it, from their own post.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <h2>What's baking</h2>
+  <p class="sub">From the bakery's own posts. The shop doesn't post prices — call (215) 276-2000 for today's selection and prices.</p>
+
+  <div class="menu-group">
+    <h3>Breads &amp; pastries</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Banana Bread</span></div>
+      <div class="item"><span class="name">Pizza Bread</span></div>
+      <div class="item"><span class="name">Madeleines</span></div>
+      <div class="item"><span class="name">Korean Twisted Doughnut</span></div>
+      <div class="item"><span class="name">Cream Puff</span></div>
+      <div class="item"><span class="name">Butter Ring Cookies</span></div>
+      <div class="item"><span class="name">Oatmeal Cookie<span class="sizes">Oatmeal, chocolate, and black sesame</span></span></div>
+      <div class="item"><span class="name">Coffee Lyonnaise<span class="sizes">Coffee, almond flour, butter cream filling</span></span></div>
+      <div class="item"><span class="name">Dubai Chewy Cookie</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Cakes</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Strawberry Cake</span></div>
+      <div class="item"><span class="name">Strawberry Shortcake</span></div>
+      <div class="item"><span class="name">Mocha Cake</span></div>
+      <div class="item"><span class="name">Marble Cake<span class="sizes">Moist cake with vanilla and chocolate swirls</span></span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Waffles &amp; cold sweets</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Oreo Waffle</span></div>
+      <div class="item"><span class="name">Strawberry Waffle</span></div>
+      <div class="item"><span class="name">Red Bean Bingsu<span class="sizes">Korean shaved ice with red bean and fruits</span></span></div>
+      <div class="item"><span class="name">Housemade Ice Cream</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Smoothies</h3>
+    <p class="note">Their poster for them reads "Every day fresh, real fruit smoothies."</p>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Strawberry</span></div>
+      <div class="item"><span class="name">Mango</span></div>
+      <div class="item"><span class="name">Banana</span></div>
+      <div class="item"><span class="name">Blueberry</span></div>
+      <div class="item"><span class="name">Pineapple</span></div>
+      <div class="item"><span class="name">Peach</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Lattes, coffee &amp; frappe</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Misugaru Latte</span></div>
+      <div class="item"><span class="name">Black Sesame Latte</span></div>
+      <div class="item"><span class="name">Matcha Latte</span></div>
+      <div class="item"><span class="name">Pistachio Latte</span></div>
+      <div class="item"><span class="name">Iced Coffee</span></div>
+      <div class="item"><span class="name">Chocolate Frappe</span></div>
+      <div class="item"><span class="name">Caramel Frappe</span></div>
+      <div class="item"><span class="name">Coffee Frappe</span></div>
+    </div>
+  </div>
+
+  <div class="chips" style="margin-top:6px">
+    <span class="chip">Takeout</span>
+    <span class="chip">Baked fresh every day</span>
+    <span class="chip">Real fruit smoothies</span>
+    <span class="chip">Fresh sandwiches</span>
+    <span class="chip">Independently owned</span>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>See the food</h2>
+  <p class="sub" style="margin-bottom:16px">The bakery posts its cakes, breads and smoothies on Instagram — that's where the photos live.</p>
+  <a class="btn" href="https://www.instagram.com/parisbakerydeli.philly" style="background:var(--navy);color:#fff">@parisbakerydeli.philly on Instagram</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Visit</h2>
+  <div class="visit">
+    <div class="vcard">
+      <h3>Find us</h3>
+      <p>6773 N 5th St<br>Philadelphia, PA 19126</p>
+      <p style="margin-top:12px"><a class="big-phone" href="tel:+12152762000">(215) 276-2000</a></p>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Paris+Bakery+and+Deli+6773+N+5th+St+Philadelphia+PA+19126">Get directions →</a></p>
+      <p style="margin-top:12px;color:var(--muted)">Instagram: <a href="https://www.instagram.com/parisbakerydeli.philly">@parisbakerydeli.philly</a></p>
+    </div>
+    <div class="vcard">
+      <h3>Hours</h3>
+      <table class="hours">
+        <tr><td>Monday – Sunday</td><td>7:00 AM – 8:00 PM</td></tr>
+      </table>
+      <p style="margin-top:12px;color:var(--muted)">Open 7 days a week.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Free preview page built by KayWeb Studio for Paris Bakery and Deli — for review by the business. Not yet the bakery's official website.</p>
+  <p style="margin-top:8px">Questions about this preview: <a href="mailto:studiokayweb@gmail.com">studiokayweb@gmail.com</a></p>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+12152762000">Call the bakery</a>
+</div>
+
+</body>
+</html>
