@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gou Restaurant — Haitian Cuisine in Olney, Philadelphia</title>
+<meta name="description" content="Gou Restaurant — Haitian food in Olney, Philadelphia. Griot, rasta pasta, pwason fri and diri djon djon. Dine in, takeout, delivery and catering. BYOB.">
+<style>
+  :root{
+    --ink:#22301f;
+    --ink-soft:#43523e;
+    --cream:#faf5ec;
+    --paper:#f4ecdd;
+    --gold:#c8871a;
+    --gold-dark:#a96f10;
+    --green:#2e4a2a;
+    --line:#e2d7c3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+  img{display:block;max-width:100%}
+  a{color:var(--gold-dark)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+
+  /* top bar */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(34,48,31,.97);
+    color:#f5efe1;
+    border-bottom:3px solid var(--gold);
+  }
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+  .brand{font-family:Georgia,serif;font-size:1.45rem;letter-spacing:.02em;color:#fff;text-decoration:none}
+  .brand em{color:var(--gold);font-style:normal}
+  .brand small{display:block;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:#cfc7ae}
+  .topcall{
+    background:var(--gold);color:#fff;text-decoration:none;font-weight:700;
+    padding:9px 16px;border-radius:999px;font-size:.92rem;white-space:nowrap;
+  }
+  .topcall:active{background:var(--gold-dark)}
+
+  /* hero */
+  .hero{background:var(--green);color:#f7f2e4}
+  .hero .wrap{display:grid;grid-template-columns:1fr;gap:0;padding:0;max-width:none}
+  .hero-photo{position:relative;min-height:300px}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 85%;position:absolute;inset:0}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,36,21,0) 40%,rgba(24,36,21,.55))}
+  .hero-text{padding:34px 20px 38px;max-width:1060px;margin:0 auto;width:100%}
+  .kicker{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:#e9c883;margin-bottom:12px}
+  .hero h1{font-size:2.35rem;line-height:1.12;font-weight:700;color:#fff}
+  .hero h1 .gold{color:var(--gold)}
+  .hero p.lede{margin-top:14px;font-size:1.06rem;color:#e8e2cf;max-width:34em}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:13px 22px;font-size:1rem}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-ghost{border:2px solid #d8cfb4;color:#f7f2e4}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:.92rem;color:#ddd5bd}
+  .hero-facts b{color:#fff}
+  .stars{color:var(--gold);letter-spacing:.08em}
+
+  /* sections */
+  section{padding:44px 0}
+  .sec-head{margin-bottom:20px}
+  .sec-head .kicker{color:var(--gold-dark)}
+  .sec-head h2{font-size:1.75rem;line-height:1.2}
+  .rule{width:52px;height:3px;background:var(--gold);border-radius:2px;margin-top:10px}
+
+  .about{background:var(--cream)}
+  .about p{font-size:1.05rem;color:var(--ink-soft);max-width:44em}
+  .about p + p{margin-top:12px}
+  .about .mission{font-family:Georgia,serif;font-style:italic;font-size:1.18rem;color:var(--ink);border-left:4px solid var(--gold);padding-left:16px;margin:20px 0;max-width:38em}
+  .press{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;max-width:44em}
+  .press q{font-family:Georgia,serif;font-size:1.08rem}
+  .press span{display:block;margin-top:6px;font-size:.85rem;color:var(--ink-soft)}
+
+  .dishes{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .dish-grid{display:grid;grid-template-columns:1fr;gap:18px}
+  .dish{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .dish img{width:100%;height:210px;object-fit:cover}
+  .dish .d-body{padding:16px 18px 18px}
+  .dish h3{font-size:1.16rem;margin-bottom:5px}
+  .dish p{font-size:.95rem;color:var(--ink-soft)}
+  .menu-list{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+  .menu-list h3{font-size:1.1rem;margin-bottom:10px}
+  .menu-list ul{list-style:none;columns:1}
+  .menu-list li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:.98rem}
+  .menu-list li:last-child{border-bottom:none}
+  .menu-list li b{font-family:Georgia,serif}
+  .menu-note{font-size:.88rem;color:var(--ink-soft);margin-top:12px}
+
+  .good .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:.95rem;font-weight:600}
+  .chip span{color:var(--gold-dark);margin-right:6px}
+
+  .reviews{background:var(--green);color:#eee8d5}
+  .reviews .sec-head h2{color:#fff}
+  .rev-grid{display:grid;grid-template-columns:1fr;gap:16px}
+  .rev{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px}
+  .rev .stars{font-size:.95rem}
+  .rev p{font-family:Georgia,serif;font-style:italic;font-size:1.05rem;margin:8px 0 10px;color:#f4efdd}
+  .rev small{color:#c9c0a4;font-size:.85rem}
+
+  .visit .cols{display:grid;grid-template-columns:1fr;gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:1.12rem;margin-bottom:12px}
+  table.hours{width:100%;border-collapse:collapse;font-size:.97rem}
+  table.hours td{padding:6px 0;border-bottom:1px dashed var(--line)}
+  table.hours tr:last-child td{border-bottom:none}
+  table.hours td:last-child{text-align:right;font-weight:600}
+  .addr{font-size:1.02rem;margin-bottom:6px}
+  .visit .btn{margin-top:12px}
+
+  footer{background:var(--ink);color:#cfc7ae;padding:30px 0 92px;font-size:.92rem}
+  footer .brand{font-size:1.25rem}
+  footer a{color:#e9c883}
+  .preview-note{margin-top:16px;font-size:.8rem;color:#9a927c;border-top:1px solid #3a4a36;padding-top:12px}
+
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:var(--gold);text-align:center;
+    box-shadow:0 -2px 14px rgba(0,0,0,.18);
+  }
+  .callbar a{display:block;color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:15px 10px}
+
+  @media(min-width:760px){
+    .hero .wrap{grid-template-columns:1.05fr 1fr;max-width:1060px;padding:0 20px;gap:34px;align-items:center}
+    .hero-photo{min-height:420px;border-radius:16px;overflow:hidden;margin:34px 0}
+    .hero-photo img{border-radius:16px}
+    .hero-text{padding:34px 0}
+    .hero h1{font-size:2.9rem}
+    .dish-grid{grid-template-columns:repeat(3,1fr)}
+    .menu-list ul{columns:2;column-gap:34px}
+    .rev-grid{grid-template-columns:1fr 1fr}
+    .visit .cols{grid-template-columns:1fr 1fr}
+    .callbar{display:none}
+    footer{padding-bottom:30px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#">Gou<em>!</em><small>Haitian Cuisine · Olney</small></a>
+    <a class="topcall" href="tel:+12673354176">Call (267) 335-4176</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="kicker">Haitian Restaurant · Philadelphia</div>
+      <h1>A taste of <span class="gold">Haiti</span>, right here in Olney.</h1>
+      <p class="lede">Griot, rasta pasta, pwason fri and diri djon djon — Haitian dishes, cooked the traditional way. Eat in with family, grab takeout, or let us cater your next gathering.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="tel:+12673354176">Call to order</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Gou+Restaurant+5734+Old+2nd+St+Philadelphia+PA+19120">Get directions</a>
+      </div>
+      <div class="hero-facts">
+        <span><span class="stars">★★★★★</span> <b>4.8</b> · 700+ Google reviews</span>
+        <span><b>BYOB</b> welcome</span>
+        <span>Open Tue–Sat · 11 AM – 10 PM</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/hero-interior.jpg" alt="Inside Gou Restaurant in Olney, Philadelphia — the dining room with its Gou! sign">
+    </div>
+  </div>
+</div>
+
+<section class="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Welcome to Gou</div>
+      <h2>Traditional Haitian recipes</h2>
+      <div class="rule"></div>
+    </div>
+    <p class="mission">&ldquo;Our mission is to deliver cultural and traditional recipes, to satisfy your taste buds with a smile and a side of great customer service.&rdquo;</p>
+    <p>You'll find us on Old 2nd Street in Olney, in a dining room with big wooden tables. The menu is the classics — pwason fri, diri djon djon, legume, griot. We also do takeout and delivery, and we cater parties and special occasions.</p>
+    <div class="press">
+      <q>Gou, bar none, has the best Haitian food in Philly.</q>
+      <span>— The Infatuation, Philadelphia restaurant guide</span>
+    </div>
+  </div>
+</section>
+
+<section class="dishes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">From our kitchen</div>
+      <h2>A few favorites</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="dish-grid">
+      <article class="dish">
+        <img src="img/dish-plantain-cups.jpg" alt="Godé Banan — fried plantain cups topped with pikliz">
+        <div class="d-body">
+          <h3>Godé Banan</h3>
+          <p>Three plantain cups topped with your choice of shrimp, pork, or boulet, and our homemade pikliz. · $15</p>
+        </div>
+      </article>
+      <article class="dish">
+        <img src="img/dish-wings.jpg" alt="Zèl Poul — fried chicken wings with mango">
+        <div class="d-body">
+          <h3>Zèl Poul</h3>
+          <p>Fried chicken wings in your choice of sauce — mango, Faye's hot honey, or jerk. · $16</p>
+        </div>
+      </article>
+      <article class="dish">
+        <img src="img/dish-cheesecake.jpg" alt="A slice of Gou cheesecake with chocolate drizzle and a cherry">
+        <div class="d-body">
+          <h3>Gou Cheesecake</h3>
+          <p>Cheesecake by the slice, with a chocolate drizzle. · $7.50</p>
+        </div>
+      </article>
+    </div>
+    <div class="menu-list">
+      <h3>More favorites</h3>
+      <ul>
+        <li><b>Griot</b> — fried pork with plantains and your choice of rice · $24</li>
+        <li><b>Rasta Pasta</b> — penne in a Caribbean cream sauce, with chicken, shrimp, or both · $28</li>
+        <li><b>Pwason Fri</b> — fried snapper, served with sauce and pikliz · $39</li>
+        <li><b>Poule Nan Sauce</b> — chicken in a Haitian red sauce with peppers and onions · $20</li>
+        <li><b>Legume</b> — Haitian vegetable stew · $23</li>
+        <li><b>Diri Djon Djon</b> — black mushroom rice</li>
+        <li><b>Oxtails</b> — oxtail stew, with your choice of accompaniments · $27</li>
+        <li><b>Boulet</b> — hand-rolled meatballs, seasoned and deep fried · $8</li>
+        <li><b>Lemonade</b> — squeezed in-house</li>
+      </ul>
+      <p class="menu-note">That's just part of the menu — see it all, and order ahead, on our <a href="https://order.toasttab.com/online/gourestaurant">Toast page</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="good">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Good to know</div>
+      <h2>Dine-in, takeout &amp; delivery</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="chips">
+      <div class="chip"><span>●</span>Dine-in</div>
+      <div class="chip"><span>●</span>Takeout</div>
+      <div class="chip"><span>●</span>Delivery</div>
+      <div class="chip"><span>●</span>Catering &amp; events</div>
+      <div class="chip"><span>●</span>BYOB</div>
+      <div class="chip"><span>●</span>Vegetarian options</div>
+      <div class="chip"><span>●</span>Wheelchair accessible</div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Word of mouth</div>
+      <h2>What our guests say</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="rev-grid">
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;The food is DELICIOUS. The atmosphere is inviting. And the staff friendly and present. We've found our new Haitian spot!&rdquo;</p>
+        <small>— Avi W., Google review</small>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;Gou is the best spot in Philly for Haitian food! They are always decently priced, the staff are pleasant and the food never misses!&rdquo;</p>
+        <small>— Michaela P., Google review</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Visit us</div>
+      <h2>Hours &amp; location</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cols">
+      <div class="card">
+        <h3>Opening hours</h3>
+        <table class="hours">
+          <tr><td>Tuesday</td><td>11:00 AM – 10:00 PM</td></tr>
+          <tr><td>Wednesday</td><td>11:00 AM – 10:00 PM</td></tr>
+          <tr><td>Thursday</td><td>11:00 AM – 10:00 PM</td></tr>
+          <tr><td>Friday</td><td>11:00 AM – 10:00 PM</td></tr>
+          <tr><td>Saturday</td><td>11:00 AM – 10:00 PM</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+          <tr><td>Monday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h3>Find us</h3>
+        <p class="addr"><b>Gou Restaurant</b><br>5734 Old 2nd St<br>Philadelphia, PA 19120</p>
+        <p>Phone: <a href="tel:+12673354176">(267) 335-4176</a><br>
+        Instagram: <a href="https://www.instagram.com/gouphilly">@gouphilly</a></p>
+        <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Gou+Restaurant+5734+Old+2nd+St+Philadelphia+PA+19120">Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#">Gou<em>!</em></a>
+    <p style="margin-top:8px">Haitian cuisine in Olney, Philadelphia · (267) 335-4176</p>
+    <p class="preview-note">Free preview page built by KayWeb Studio for Gou Restaurant — for review by the business. Not yet the restaurant's official website.</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+12673354176">📞 Call Gou — (267) 335-4176</a></div>
+
+</body>
+</html>
