@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Georgiana's Caribbean Cuisine — Jamaican Restaurant on Chelten Ave, Philadelphia</title>
+<meta name="description" content="Georgiana's Caribbean Cuisine — Jamaican restaurant at 1904 E Chelten Ave, Philadelphia. Oxtail, jerk chicken, curried goat, seafood, rasta pasta and homemade ginger juices. Open 7 days. Call (267) 766-6543.">
+<style>
+  :root{
+    --cream:#faf6ec; --paper:#f3ecd9; --ink:#26302a; --muted:#5c665e;
+    --green:#1e6b34; --green-dark:#174f27; --gold:#d9a514; --line:#e2d9c2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+  a{color:var(--green-dark)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .topbar{background:var(--green-dark);color:#f5efdd;font-size:.86rem;padding:8px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .topbar a{color:#ffd94d;text-decoration:none;font-weight:700}
+  header.hero{background:var(--green);color:#fff;padding:44px 0 0}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+  .kicker{color:#ffd94d;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:2.7rem;line-height:1.12;margin:10px 0 12px;font-weight:700}
+  .hero p.lede{font-size:1.13rem;color:#eef3e4;max-width:34rem}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:1rem}
+  .btn-call{background:#ffd94d;color:#26302a}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .facts{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 30px}
+  .fact{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:999px;font-size:.9rem;color:#fff}
+  .fact b{color:#ffd94d}
+  .hero-photo{border-radius:14px 14px 0 0;overflow:hidden;line-height:0}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+  section{padding:44px 0}
+  section.alt{background:var(--paper)}
+  h2{font-size:1.9rem;margin-bottom:8px}
+  .sub{color:var(--muted);max-width:44rem;margin-bottom:24px}
+  .about p{max-width:46rem;margin-bottom:14px;font-size:1.05rem}
+  .about .taste{font-family:Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--green-dark)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .card .pad{padding:16px 18px 18px}
+  .card h3{font-size:1.2rem;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+  .card h3 .price{color:var(--green-dark);white-space:nowrap}
+  .card p{color:var(--muted);font-size:.96rem;margin-top:6px}
+  .card .tag{display:inline-block;background:#fdf3d0;color:#7a5b00;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:8px;letter-spacing:.03em}
+  .card.panel{background:var(--green);border-color:var(--green)}
+  .card.panel h3{color:#fff;font-size:1.45rem;display:block}
+  .card.panel h3 .price{color:#ffd94d;display:block;margin-top:6px;font-size:1.3rem}
+  .card.panel p{color:#e6efdb}
+  .card.panel .tag{background:#ffd94d;color:#4a3a00}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px}
+  .menu-group{margin-bottom:30px}
+  .menu-group h3{font-size:1.25rem;border-bottom:2px solid var(--gold);padding-bottom:6px;margin-bottom:6px}
+  .menu-group .note{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .item{display:flex;align-items:baseline;gap:8px;padding:6px 0}
+  .item .name{font-weight:600}
+  .item .sizes{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .item .dots{flex:1;border-bottom:1px dotted #b9ac87;transform:translateY(-3px)}
+  .item .pr{font-weight:700;color:var(--green-dark);white-space:nowrap}
+  .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .photos figure{border-radius:12px;overflow:hidden;line-height:0;background:#fff;border:1px solid var(--line)}
+  .photos img{width:100%;aspect-ratio:3/3.4;object-fit:cover}
+  .photos figcaption{line-height:1.4;font-size:.85rem;color:var(--muted);padding:9px 12px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.93rem}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+  .review p{font-size:1rem}
+  .review .who{margin-top:12px;color:var(--muted);font-size:.88rem;font-weight:700}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .vcard h3{font-size:1.2rem;margin-bottom:10px}
+  table.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+  table.hours td{padding:5px 0;border-bottom:1px solid var(--line)}
+  table.hours td:last-child{text-align:right;font-weight:600}
+  table.hours tr:last-child td{border-bottom:none}
+  .big-phone{font-size:1.5rem;font-weight:800;color:var(--green-dark);text-decoration:none}
+  footer{background:var(--green-dark);color:#cfdcc4;padding:28px 0;font-size:.9rem}
+  footer a{color:#ffd94d}
+  .callbar{display:none}
+  @media (max-width:760px){
+    h1{font-size:2.1rem}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-photo img{aspect-ratio:4/3;object-position:50% 12%}
+    .cards,.reviews,.photos{grid-template-columns:1fr}
+    .menu-grid,.visit{grid-template-columns:1fr}
+    .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--green-dark);padding:10px 14px;gap:10px;z-index:50}
+    .callbar a{flex:1;text-align:center;background:#ffd94d;color:#26302a;font-weight:800;padding:12px;border-radius:8px;text-decoration:none}
+    .callbar a.order{background:#fff}
+    body{padding-bottom:64px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Georgiana's Caribbean Cuisine · 1904 E Chelten Ave, Philadelphia</span>
+  <a href="tel:+12677666543">Call (267) 766-6543</a>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">Jamaican restaurant · East Chelten Ave</div>
+      <h1>Georgiana's Caribbean Cuisine</h1>
+      <p class="lede">Oxtail, jerk chicken, curried goat and seafood cooked to order — plus homemade ginger juices, made right here on Chelten Ave.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+12677666543">Call to order</a>
+        <a class="btn btn-ghost" href="https://www.doordash.com/store/Georgiana-s-Caribbean-Cuisine-Philadelphia-23575881/">Order on DoorDash</a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+      <div class="facts">
+        <span class="fact"><b>★★★★</b> 4.0 · 200+ Google reviews</span>
+        <span class="fact">Open 7 days</span>
+        <span class="fact">Take-out &amp; delivery</span>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="img/storefront.jpg" alt="The front of Georgiana's Caribbean Cuisine on East Chelten Ave, with its yellow sign"></div>
+  </div>
+</div></header>
+
+<section><div class="wrap about">
+  <h2>From Portland, Jamaica, to Chelten Ave</h2>
+  <p>Georgiana comes from Portland — the parish on Jamaica's northeast coast where jerk cooking comes from — and her menu is the food of home: platters served with two sides, ackee and saltfish in the morning, soups, pasta bowls, and juices made in the shop, most of them with ginger.</p>
+  <p>Breakfast runs daily until 3pm. Seafood is cooked fresh to order, so give it 15–20 minutes. And if you're feeding a crowd, the kitchen sells its platters by the tray — see catering below.</p>
+  <p class="taste">"Taste It!" — the words on the shop window.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>A few favorites</h2>
+  <p class="sub">The dishes customers order again and again.</p>
+  <div class="cards">
+    <div class="card panel"><div class="pad">
+      <span class="tag">#1 MOST LIKED ON DOORDASH</span>
+      <h3>Oxtail <span class="price">Medium $23.00 · Large $27.00</span></h3>
+      <p>The most-ordered dish in the house. Like every platter here, it comes with two sides.</p>
+    </div></div>
+    <div class="card">
+      <img src="img/dish-rasta-pasta.jpg" alt="A bowl of rasta pasta with shrimp, peppers and broccoli at Georgiana's">
+      <div class="pad">
+        <h3>Shrimp Rasta Pasta <span class="price">$24.50</span></h3>
+        <p>Penne in a creamy sauce with shrimp, sweet peppers and broccoli — one of the kitchen's pasta bowls.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/dish-mac-cheese.jpg" alt="A bowl of baked mac and cheese with a browned cheese top at Georgiana's">
+      <div class="pad">
+        <h3>Mac and Cheese <span class="price">$6.00</span></h3>
+        <p>Baked with a browned cheese top. The side that turns up in review after review.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <h2>The menu</h2>
+  <p class="sub">Prices from the restaurant's own online menus — DoorDash and Uber Eats. Platters are served with two sides.</p>
+
+  <div class="menu-group">
+    <h3>Platters</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Oxtail<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$23.00 / $27.00</span></div>
+      <div class="item"><span class="name">Jerk Chicken<span class="sizes">Small / Medium / Large</span></span><span class="dots"></span><span class="pr">$12.50 / $14.00 / $17.00</span></div>
+      <div class="item"><span class="name">Peppered Steak<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$20.00 / $25.00</span></div>
+      <div class="item"><span class="name">Curried Chicken<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$14.00 / $17.00</span></div>
+      <div class="item"><span class="name">Brown-Stewed Chicken<span class="sizes">Small / Medium / Large</span></span><span class="dots"></span><span class="pr">$12.50 / $14.00 / $17.00</span></div>
+      <div class="item"><span class="name">Curried Goat<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$19.00 / $23.00</span></div>
+      <div class="item"><span class="name">Jerk Bar-B-Cued Chicken<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$16.50 / $18.50</span></div>
+      <div class="item"><span class="name">Jerk Pork<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$15.50 / $18.00</span></div>
+      <div class="item"><span class="name">Fried Chicken<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$14.00 / $17.00</span></div>
+      <div class="item"><span class="name">Ackee &amp; Salt/ Cod Fish</span><span class="dots"></span><span class="pr">$16.50</span></div>
+      <div class="item"><span class="name">Curried Chickpea</span><span class="dots"></span><span class="pr">$19.00</span></div>
+      <div class="item"><span class="name">Vegetable Platters<span class="sizes">Small / Medium / Large</span></span><span class="dots"></span><span class="pr">$10.50 / $12.50 / $14.50</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Seafood</h3>
+    <p class="note">Made fresh to order — 15–20 minutes.</p>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Red Snapper</span><span class="dots"></span><span class="pr">$30.00</span></div>
+      <div class="item"><span class="name">Salmon</span><span class="dots"></span><span class="pr">$26.00</span></div>
+      <div class="item"><span class="name">Snapper Only</span><span class="dots"></span><span class="pr">$25.00</span></div>
+      <div class="item"><span class="name">Shrimp<span class="sizes">Large / Side</span></span><span class="dots"></span><span class="pr">$24.00 / $15.50</span></div>
+      <div class="item"><span class="name">Fried Whiting<span class="sizes">Small / Medium / Large</span></span><span class="dots"></span><span class="pr">$13.50 / $15.50 / $17.50</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Pasta</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Oxtail Rasta Pasta</span><span class="dots"></span><span class="pr">$28.50</span></div>
+      <div class="item"><span class="name">Jerk Chicken W/ Shrimp Pasta</span><span class="dots"></span><span class="pr">$28.00</span></div>
+      <div class="item"><span class="name">Jerk Chicken Rasta Pasta</span><span class="dots"></span><span class="pr">$19.50</span></div>
+      <div class="item"><span class="name">Jerked Chicken Pasta</span><span class="dots"></span><span class="pr">$18.50</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Wings &amp; sides</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Wings<span class="sizes">Medium / Large</span></span><span class="dots"></span><span class="pr">$14.50 / $18.50</span></div>
+      <div class="item"><span class="name">Wings (single)</span><span class="dots"></span><span class="pr">$2.50</span></div>
+      <div class="item"><span class="name">Mac and Cheese</span><span class="dots"></span><span class="pr">$6.00</span></div>
+      <div class="item"><span class="name">Callaloo</span><span class="dots"></span><span class="pr">$6.50</span></div>
+      <div class="item"><span class="name">Candied Yams</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Collard Greens</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Fried Plantains</span><span class="dots"></span><span class="pr">$5.00</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Homemade juices</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Pineapple &amp; Ginger</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Sorrel &amp; Ginger</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Kiwi &amp; Ginger punch</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Cucumber &amp; Ginger</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Beetroot &amp; Ginger</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Carrot &amp; Ginger</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Fruit punch</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Ginger Beer</span><span class="dots"></span><span class="pr">$5.00</span></div>
+      <div class="item"><span class="name">Lemonade</span><span class="dots"></span><span class="pr">$3.00</span></div>
+    </div>
+    <p class="note" style="margin-top:14px">Jamaican breakfast is served daily until 3pm — Ackee &amp; Saltfish, Callaloo &amp; Saltfish, porridge and more. Ask when you call. There's a school lunch special too.</p>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Catering trays</h2>
+  <p class="sub">Feeding a crowd? The kitchen sells its platters by the tray. Call ahead to order.</p>
+  <div class="menu-grid">
+    <div class="item"><span class="name">Oxtail<span class="sizes">Half tray / Full tray</span></span><span class="dots"></span><span class="pr">$250.00 / $500.00</span></div>
+    <div class="item"><span class="name">Curried Goat<span class="sizes">Half tray / Full tray</span></span><span class="dots"></span><span class="pr">$160.00 / $320.00</span></div>
+    <div class="item"><span class="name">Peppered Steak<span class="sizes">Half tray / Full tray</span></span><span class="dots"></span><span class="pr">$160.00 / $320.00</span></div>
+    <div class="item"><span class="name">Jerk Bar-B-Cued Chicken<span class="sizes">Half tray / Full tray</span></span><span class="dots"></span><span class="pr">$75.00 / $150.00</span></div>
+    <div class="item"><span class="name">Fried Chicken<span class="sizes">Full tray</span></span><span class="dots"></span><span class="pr">$120.00</span></div>
+    <div class="item"><span class="name">Curried Chicken<span class="sizes">Full tray</span></span><span class="dots"></span><span class="pr">$120.00</span></div>
+    <div class="item"><span class="name">Fried Whiting<span class="sizes">Full tray</span></span><span class="dots"></span><span class="pr">$155.50</span></div>
+    <div class="item"><span class="name">Wings<span class="sizes">Half tray / Full tray</span></span><span class="dots"></span><span class="pr">$85.50 / $160.50</span></div>
+  </div>
+  <div class="cta-row" style="margin-top:20px">
+    <a class="btn btn-call" href="tel:+12677666543" style="background:var(--green);color:#fff">Call about catering</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>The shop itself</h2>
+  <p class="sub">No stock photos — this is the real place, and the real menu on the counter.</p>
+  <div class="photos">
+    <figure><img src="img/menu-cover.jpg" alt="The cover of Georgiana's printed menu, with the Jamaican flag colors"><figcaption>The printed menu — Georgiana's name over a map of Jamaica, Portland marked.</figcaption></figure>
+    <figure><img src="img/storefront-night.jpg" alt="Georgiana's storefront in the evening with the OPEN sign lit"><figcaption>Chelten Ave in the evening, OPEN sign on.</figcaption></figure>
+    <figure><img src="img/menu-inside.jpg" alt="Inside pages of Georgiana's printed menu — breakfast, lunch and dinner, sides and seafood"><figcaption>Breakfast, lunch &amp; dinner, sides and seafood — the full printed menu.</figcaption></figure>
+  </div>
+  <div class="chips" style="margin-top:22px">
+    <span class="chip">Take-out</span>
+    <span class="chip">Delivery — DoorDash &amp; Uber Eats</span>
+    <span class="chip">Catering trays</span>
+    <span class="chip">Jamaican breakfast until 3pm</span>
+    <span class="chip">Homemade juices</span>
+    <span class="chip">School lunch special — ask in store</span>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>What customers say</h2>
+  <p class="sub">From the restaurant's DoorDash reviews.</p>
+  <div class="reviews">
+    <div class="review">
+      <p>"Georgiana's DON'T MISS!!! I've had the Oxtail (Large) a few times (with a double Mac &amp; Cheese) and I can't recommend it enough!! The portions are heavy and the flavor is out of this world!"</p>
+      <div class="who">— Michael B, DoorDash review</div>
+    </div>
+    <div class="review">
+      <p>"The oxtails were juicy, delicious, and easy to eat off the skins. The collard greens were on point."</p>
+      <div class="who">— Teraca F, DoorDash review</div>
+    </div>
+    <div class="review">
+      <p>"Now that's the true definition of JERK chicken!!"</p>
+      <div class="who">— C N, DoorDash review</div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Visit</h2>
+  <div class="visit">
+    <div class="vcard">
+      <h3>Find us</h3>
+      <p>1904 E Chelten Ave<br>Philadelphia, PA 19138</p>
+      <p style="margin-top:12px"><a class="big-phone" href="tel:+12677666543">(267) 766-6543</a></p>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Georgiana's+Caribbean+Cuisine+1904+E+Chelten+Ave+Philadelphia+PA+19138">Get directions →</a></p>
+      <p style="margin-top:12px;color:var(--muted)">Instagram &amp; Facebook: <a href="https://www.instagram.com/georgianas_caribbean_cuisine/">@georgianas_caribbean_cuisine</a></p>
+    </div>
+    <div class="vcard">
+      <h3>Hours</h3>
+      <table class="hours">
+        <tr><td>Monday – Thursday</td><td>10:00 AM – 10:00 PM</td></tr>
+        <tr><td>Friday – Saturday</td><td>10:00 AM – 11:00 PM</td></tr>
+        <tr><td>Sunday</td><td>10:00 AM – 8:00 PM</td></tr>
+      </table>
+      <p style="margin-top:12px;color:var(--muted)">Open 7 days a week.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Free preview page built by KayWeb Studio for Georgiana's Caribbean Cuisine — for review by the business. Not yet the restaurant's official website.</p>
+  <p style="margin-top:8px">Questions about this preview: <a href="mailto:studiokayweb@gmail.com">studiokayweb@gmail.com</a></p>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+12677666543">Call to order</a>
+  <a class="order" href="https://www.doordash.com/store/Georgiana-s-Caribbean-Cuisine-Philadelphia-23575881/">DoorDash</a>
+</div>
+
+</body>
+</html>
