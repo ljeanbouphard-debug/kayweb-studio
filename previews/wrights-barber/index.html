@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wright's Barbershop — 72nd Avenue, Philadelphia</title>
+<meta name="description" content="Wright's Barbershop — neighborhood barbershop at 1901 72nd Ave, Philadelphia. Book ahead on the Square Go app, or walk in when there's an opening. Open Monday to Saturday. Call (215) 548-6026.">
+<style>
+  :root{
+    --cream:#faf6ec; --paper:#f2ead9; --ink:#1c1d21; --muted:#6a655c;
+    --char:#101114; --char2:#1a1b1f; --red:#b3272d; --red-dark:#8c1d22;
+    --blue:#274b73; --line:#e0d5bf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+  a{color:var(--red-dark)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .pole{height:10px;background:repeating-linear-gradient(45deg,var(--red) 0 16px,#fff 16px 32px,var(--blue) 32px 48px,#fff 48px 64px)}
+  .topbar{background:var(--char);color:#f5efdd;font-size:.86rem;padding:8px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .topbar a{color:#ffb3ab;text-decoration:none;font-weight:700}
+  header.hero{background:var(--char);color:#fff;padding:44px 0 48px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+  .kicker{color:#ffb3ab;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:2.7rem;line-height:1.12;margin:10px 0 12px;font-weight:700}
+  .hero p.lede{font-size:1.13rem;color:#e9e6df;max-width:34rem}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:1rem}
+  .btn-call{background:var(--red);color:#fff}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .facts{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+  .fact{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:999px;font-size:.9rem;color:#fff}
+  .fact b{color:#ffb3ab}
+  .hero-card{border-radius:14px;overflow:hidden;background:var(--char2);border:1px solid rgba(255,255,255,.16);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  .hero-card .inner{padding:30px 28px 26px;text-align:center}
+  .hero-card .shopname{font-family:Georgia,"Times New Roman",serif;font-size:1.9rem;letter-spacing:.06em;color:#fff;line-height:1.2}
+  .hero-card .rule{width:64px;height:3px;background:var(--red);margin:16px auto}
+  .hero-card .ownwords{font-family:Georgia,serif;font-style:italic;font-size:1.13rem;color:#f0ead9;margin-bottom:12px}
+  .hero-card figcaption{font-size:.88rem;color:#b9b2a4;padding:0 22px 18px;text-align:center}
+  section{padding:44px 0}
+  section.alt{background:var(--paper)}
+  h2{font-size:1.9rem;margin-bottom:8px}
+  .sub{color:var(--muted);max-width:44rem;margin-bottom:24px}
+  .about p{max-width:46rem;margin-bottom:14px;font-size:1.05rem}
+  .about .taste{font-family:Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--red-dark)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .card .pad{padding:20px}
+  .card h3{font-size:1.25rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.96rem}
+  .card .tag{display:inline-block;background:#fbe9e7;color:var(--red-dark);font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px}
+  .item{padding:6px 0}
+  .item .name{font-weight:600}
+  .item .sizes{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.93rem}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .vcard h3{font-size:1.2rem;margin-bottom:10px}
+  table.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+  table.hours td{padding:5px 0;border-bottom:1px solid var(--line)}
+  table.hours td:last-child{text-align:right;font-weight:600}
+  table.hours tr:last-child td{border-bottom:none}
+  .big-phone{font-size:1.5rem;font-weight:800;color:var(--ink);text-decoration:none}
+  .sister{margin-top:20px;background:var(--char);color:#f0ead9;border-radius:12px;padding:22px}
+  .sister h3{color:#fff;font-size:1.2rem;margin-bottom:6px}
+  .sister a{color:#ffb3ab}
+  footer{background:var(--char);color:#cfc9bb;padding:28px 0;font-size:.9rem}
+  footer a{color:#ffb3ab}
+  .callbar{display:none}
+  @media (max-width:760px){
+    h1{font-size:2.1rem}
+    .hero-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    .menu-grid,.visit{grid-template-columns:1fr}
+    .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--char);padding:10px 14px;gap:10px;z-index:50}
+    .callbar a{flex:1;text-align:center;background:var(--red);color:#fff;font-weight:800;padding:12px;border-radius:8px;text-decoration:none}
+    body{padding-bottom:64px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Wright's Barbershop · 1901 72nd Ave, Philadelphia</span>
+  <a href="tel:+12155486026">Call (215) 548-6026</a>
+</div></div>
+<div class="pole"></div>
+
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">Barbershop · 72nd Avenue, West Oak Lane</div>
+      <h1>Wright's Barbershop</h1>
+      <p class="lede">A neighborhood barbershop on 72nd Avenue in West Oak Lane. Book your chair ahead on the Square Go app — or walk in when there's an opening.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+12155486026">Call the shop</a>
+        <a class="btn btn-ghost" href="#booking">How booking works</a>
+      </div>
+      <div class="facts">
+        <span class="fact"><b>★</b> 4.3 on Google · 42 reviews</span>
+        <span class="fact">Walk-ins welcome upon availability</span>
+        <span class="fact">Book on the Square Go app</span>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <div class="pole"></div>
+      <div class="inner">
+        <div class="shopname">WRIGHT'S<br>BARBERSHOP</div>
+        <div class="rule"></div>
+        <p class="ownwords">"Book using the link on our page or using the Square Go app for iPhone!"</p>
+        <p class="ownwords">"Walk-ins are welcome upon availability!"</p>
+      </div>
+      <figcaption>The shop's own words, from its Facebook posts.</figcaption>
+    </figure>
+  </div>
+</div></header>
+
+<section><div class="wrap about">
+  <h2>A neighborhood shop, in every sense</h2>
+  <p>Wright's Barbershop sits at 1901 72nd Avenue in West Oak Lane. The sign over the door reads "wright's hair styling" — it shows in a photo the shop itself posted — and the chairs stay busy six days a week.</p>
+  <p>The shop is a community fixture, too. The Defender Association of Philadelphia has held its Shop Talk events here — free help days with record expungements and pardon application support for neighbors who need them.</p>
+  <p class="taste">"Walk-ins are welcome upon availability." — the shop's own words.</p>
+</div></section>
+
+<section class="alt" id="booking"><div class="wrap">
+  <h2>From their Facebook</h2>
+  <p class="sub">How the shop runs, from its own posts.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="pad">
+        <span class="tag">FROM THEIR FACEBOOK</span>
+        <h3>Book ahead on Square Go</h3>
+        <p>The shop takes bookings through the Square Go app for iPhone: "Book using the link on our page or using the Square Go app." A few taps and you're booked.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <span class="tag">FROM THEIR FACEBOOK</span>
+        <h3>Walk-ins welcome</h3>
+        <p>No appointment? The shop's ads say it plainly: "Walk-ins are welcome upon availability." One Saturday post from the shop named Shelly and Sarah behind the chairs.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <span class="tag">FROM THEIR FACEBOOK</span>
+        <h3>The barbers</h3>
+        <p>The shop's own posts have introduced Jesse, Tyler and Taylor. In October 2026, it welcomed Tyler Adkins to "the Wrights Barbershop family."</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2>At the shop</h2>
+  <p class="sub">The shop doesn't post a price list — call (215) 548-6026, or open the Square Go app, for today's services and prices.</p>
+  <div class="menu-grid">
+    <div class="item"><span class="name">Haircuts</span></div>
+    <div class="item"><span class="name">Kids' haircuts<span class="sizes">A young client sits in the shop's own ad photos</span></span></div>
+  </div>
+  <div class="chips" style="margin-top:22px">
+    <span class="chip">Adults &amp; kids</span>
+    <span class="chip">Walk-ins upon availability</span>
+    <span class="chip">Book on the Square Go app</span>
+    <span class="chip">Sister shop: Wright's 2 on Temple Rd</span>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap about">
+  <h2>Shop Talk at Wright's</h2>
+  <p>The Defender Association of Philadelphia brings its Shop Talk events to the shop: free community resources and support for neighbors navigating the criminal justice system — adult and juvenile criminal record expungements, pardon application support for marijuana convictions, and information on the school-to-prison pipeline.</p>
+  <p><a href="https://phillydefenders.org/shoptalk-sept24/">More about Shop Talk, from the Defender Association →</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Visit</h2>
+  <div class="visit">
+    <div class="vcard">
+      <h3>Find us</h3>
+      <p>1901 72nd Ave<br>Philadelphia, PA 19138</p>
+      <p style="margin-top:12px"><a class="big-phone" href="tel:+12155486026">(215) 548-6026</a></p>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Wrights+Barber+Shop+1901+72nd+Ave+Philadelphia+PA+19138">Get directions →</a></p>
+      <p style="margin-top:12px;color:var(--muted)">Facebook: <a href="https://www.facebook.com/WrightsBarberShop1927">Wright's Barbershop</a></p>
+    </div>
+    <div class="vcard">
+      <h3>Hours</h3>
+      <table class="hours">
+        <tr><td>Monday – Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><td>Saturday</td><td>8:00 AM – 4:00 PM</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p style="margin-top:12px;color:var(--muted)">Open 6 days a week.</p>
+    </div>
+  </div>
+  <div class="sister">
+    <h3>The sister shop — Wright's 2 Barbershop</h3>
+    <p>7701 Temple Rd, Philadelphia, PA 19150 · <a href="tel:+12157820343">(215) 782-0343</a></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Free preview page built by KayWeb Studio for Wright's Barbershop — for review by the business. Not yet the shop's official website.</p>
+  <p style="margin-top:8px">Questions about this preview: <a href="mailto:studiokayweb@gmail.com">studiokayweb@gmail.com</a></p>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+12155486026">Call the shop</a>
+</div>
+
+</body>
+</html>
