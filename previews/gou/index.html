@@ -80,6 +80,10 @@
   .press{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;max-width:44em}
   .press q{font-family:Georgia,serif;font-size:1.08rem}
   .press span{display:block;margin-top:6px;font-size:.85rem;color:var(--ink-soft)}
+  .seenon{margin-top:16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;max-width:44em}
+  .seenon .lbl{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft)}
+  .seenon a{font-family:Georgia,serif;font-size:1.06rem;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--gold)}
+  .seenon .dot{color:var(--gold-dark)}
 
   .dishes{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .dish-grid{display:grid;grid-template-columns:1fr;gap:18px}
@@ -89,12 +93,27 @@
   .dish h3{font-size:1.16rem;margin-bottom:5px}
   .dish p{font-size:.95rem;color:var(--ink-soft)}
   .menu-list{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
-  .menu-list h3{font-size:1.1rem;margin-bottom:10px}
+  .menu-list h3{font-size:1.1rem;margin-bottom:4px}
+  .mgroup{margin-top:18px}
+  .mgroup h4{font-family:Georgia,serif;font-size:1rem;color:var(--gold-dark);border-bottom:2px solid var(--line);padding-bottom:5px;margin-bottom:4px}
   .menu-list ul{list-style:none;columns:1}
   .menu-list li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:.98rem}
   .menu-list li:last-child{border-bottom:none}
   .menu-list li b{font-family:Georgia,serif}
   .menu-note{font-size:.88rem;color:var(--ink-soft);margin-top:12px}
+
+  .catering{background:var(--cream)}
+  .catering .cols{display:grid;grid-template-columns:1fr;gap:22px;align-items:center}
+  .catering img{width:100%;height:300px;object-fit:cover;object-position:50% 78%;border-radius:14px}
+  .catering p{font-size:1.05rem;color:var(--ink-soft);max-width:36em}
+  .catering p + p{margin-top:10px}
+  .catering .btn{margin-top:18px}
+
+  .igstrip{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .ig-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .ig-grid a{display:block;border-radius:12px;overflow:hidden}
+  .ig-grid img{width:100%;aspect-ratio:1;object-fit:cover}
+  .ig-follow{margin-top:14px;font-size:.98rem}
 
   .good .chips{display:flex;flex-wrap:wrap;gap:10px}
   .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:.95rem;font-weight:600}
@@ -138,6 +157,8 @@
     .hero h1{font-size:2.9rem}
     .dish-grid{grid-template-columns:repeat(3,1fr)}
     .menu-list ul{columns:2;column-gap:34px}
+    .catering .cols{grid-template-columns:1fr 1fr}
+    .ig-grid{grid-template-columns:repeat(4,1fr)}
     .rev-grid{grid-template-columns:1fr 1fr}
     .visit .cols{grid-template-columns:1fr 1fr}
     .callbar{display:none}
@@ -162,6 +183,7 @@
       <p class="lede">Griot, rasta pasta, pwason fri and diri djon djon — Haitian dishes, cooked the traditional way. Eat in with family, grab takeout, or let us cater your next gathering.</p>
       <div class="hero-ctas">
         <a class="btn btn-gold" href="tel:+12673354176">Call to order</a>
+        <a class="btn btn-ghost" href="https://order.toasttab.com/online/gourestaurant">Order online</a>
         <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Gou+Restaurant+5734+Old+2nd+St+Philadelphia+PA+19120">Get directions</a>
       </div>
       <div class="hero-facts">
@@ -188,6 +210,12 @@
     <div class="press">
       <q>Gou, bar none, has the best Haitian food in Philly.</q>
       <span>— The Infatuation, Philadelphia restaurant guide</span>
+    </div>
+    <div class="seenon">
+      <span class="lbl">As seen on</span>
+      <a href="https://www.theinfatuation.com/philadelphia/reviews/gou-restaurant">The Infatuation</a><span class="dot">·</span>
+      <a href="https://6abc.com/gou-haitian-restaurants-where-to-eat-philly/13595390/">6ABC</a><span class="dot">·</span>
+      <a href="https://www.nbcphiladelphia.com/entertainment/philly-live/celebrating-caribbean-cuisine-at-these-new-philly-restaurants/3588449/">NBC10</a>
     </div>
   </div>
 </section>
@@ -223,20 +251,93 @@
       </article>
     </div>
     <div class="menu-list">
-      <h3>More favorites</h3>
-      <ul>
-        <li><b>Griot</b> — fried pork with plantains and your choice of rice · $24</li>
-        <li><b>Rasta Pasta</b> — penne in a Caribbean cream sauce, with chicken, shrimp, or both · $28</li>
-        <li><b>Pwason Fri</b> — fried snapper, served with sauce and pikliz · $39</li>
-        <li><b>Poule Nan Sauce</b> — chicken in a Haitian red sauce with peppers and onions · $20</li>
-        <li><b>Legume</b> — Haitian vegetable stew · $23</li>
-        <li><b>Diri Djon Djon</b> — black mushroom rice</li>
-        <li><b>Oxtails</b> — oxtail stew, with your choice of accompaniments · $27</li>
-        <li><b>Boulet</b> — hand-rolled meatballs, seasoned and deep fried · $8</li>
-        <li><b>Lemonade</b> — squeezed in-house</li>
-      </ul>
-      <p class="menu-note">That's just part of the menu — see it all, and order ahead, on our <a href="https://order.toasttab.com/online/gourestaurant">Toast page</a>.</p>
+      <h3>The menu</h3>
+      <div class="mgroup">
+        <h4>Starters</h4>
+        <ul>
+          <li><b>Zèl Poul</b> — fried chicken wings in your choice of sauce: mango Barbancourt, Faye's hot honey, or jerk · $16</li>
+          <li><b>Godé Banan</b> — three plantain cups topped with shrimp, pork, or boulet, and our homemade pikliz · $15</li>
+          <li><b>Kribich Dous Piké</b> — sweet &amp; spicy shrimp · $15</li>
+          <li><b>Gou Sampler</b> — a platter of our starters to share · $25</li>
+          <li><b>Boulet</b> — three hand-rolled meatballs, seasoned and deep fried · $8</li>
+          <li><b>Akra</b> · $7</li>
+          <li><b>Marinade</b> · $7</li>
+        </ul>
+      </div>
+      <div class="mgroup">
+        <h4>Mains</h4>
+        <ul>
+          <li><b>Griot</b> — fried pork with plantains and your choice of rice · $24</li>
+          <li><b>Oxtails</b> — oxtail stew, with your choice of accompaniments · $27</li>
+          <li><b>Tassot Kabrit</b> — fried goat · $27</li>
+          <li><b>Pwason Fri</b> — fried snapper, served with sauce and pikliz · $39</li>
+          <li><b>Pwason Nan Sauce</b> — fish in sauce · $42</li>
+          <li><b>Rasta Pasta</b> — penne in a Caribbean cream sauce, with chicken, shrimp, or both · $28</li>
+          <li><b>Legume</b> — Haitian vegetable stew · $23</li>
+          <li><b>Kodenn Nan Sauce</b> — turkey in sauce · $23</li>
+          <li><b>Kodenn Fri</b> — fried turkey · $23</li>
+          <li><b>Boulet Entrée</b> — four hand-rolled meatballs, seasoned and deep fried · $22</li>
+          <li><b>Lalo</b> — beef · $22</li>
+          <li><b>Poule Nan Sauce</b> — chicken in a Haitian red sauce with peppers and onions · $20</li>
+          <li><b>Poule Fri</b> — fried chicken · $20</li>
+        </ul>
+      </div>
+      <div class="mgroup">
+        <h4>Sides</h4>
+        <ul>
+          <li><b>Diri Djon Djon</b> — black mushroom rice</li>
+          <li><b>Rice &amp; Beans</b> · $4.50</li>
+          <li><b>Banan Fri</b> — fried plantains · $8</li>
+          <li><b>Mac Au Gratin</b></li>
+          <li><b>Pate Kode</b> — chicken or herring · $10</li>
+          <li><b>Extra Pikliz</b> · $0.50</li>
+        </ul>
+      </div>
+      <div class="mgroup">
+        <h4>Desserts &amp; drinks</h4>
+        <ul>
+          <li><b>Gou Cheesecake</b> — by the slice, with a chocolate drizzle · $7.50</li>
+          <li><b>GouKies</b> — our cookies · from $3</li>
+          <li><b>Lemonade</b> — squeezed in-house</li>
+        </ul>
+      </div>
+      <p class="menu-note">Kids' menu too — entrées $10. See the full menu, and order ahead, on our <a href="https://order.toasttab.com/online/gourestaurant">Toast page</a>.</p>
     </div>
+  </div>
+</section>
+
+<section class="catering">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="sec-head">
+          <div class="kicker">Parties &amp; gatherings</div>
+          <h2>Catering &amp; events</h2>
+          <div class="rule"></div>
+        </div>
+        <p>Gou caters parties and special occasions. The same food as our dining room — griot, pwason fri, diri djon djon — made for your gathering, whether it's a birthday, a church event, or a family celebration.</p>
+        <p>Call us, tell us how many people you're feeding and what you're thinking, and we'll work out the food with you.</p>
+        <a class="btn btn-gold" href="tel:+12673354176">Call about catering</a>
+      </div>
+      <img src="img/interior-2.jpg" alt="The dining room at Gou Restaurant, with the Gou! sign lit up at the back">
+    </div>
+  </div>
+</section>
+
+<section class="igstrip">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Follow along</div>
+      <h2>From our Instagram</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="ig-grid">
+      <a href="https://www.instagram.com/gouphilly"><img src="img/dish-wings-lemonade.jpg" alt="Zèl Poul wings on a wooden board at Gou, with lemonade and iced tea"></a>
+      <a href="https://www.instagram.com/gouphilly"><img src="img/dish-plantain-cups.jpg" alt="Godé Banan — fried plantain cups topped with pikliz"></a>
+      <a href="https://www.instagram.com/gouphilly"><img src="img/dish-cheesecake.jpg" alt="A slice of Gou cheesecake with chocolate drizzle and a cherry"></a>
+      <a href="https://www.instagram.com/gouphilly"><img src="img/hero-interior.jpg" alt="Inside Gou Restaurant in Olney — the dining room"></a>
+    </div>
+    <p class="ig-follow">See what's cooking — follow <a href="https://www.instagram.com/gouphilly">@gouphilly</a> on Instagram.</p>
   </div>
 </section>
 
@@ -276,6 +377,16 @@
         <div class="stars">★★★★★</div>
         <p>&ldquo;Gou is the best spot in Philly for Haitian food! They are always decently priced, the staff are pleasant and the food never misses!&rdquo;</p>
         <small>— Michaela P., Google review</small>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;The food was fantastic. We had the appetizer sampler, the sweet &amp; spicy shrimp were excellent. We also had the fried snapper which was cooked perfectly and the Fish in Sauce with the sauce being wonderfully balanced. The akra and marinad were great too, I would go back just for those.&rdquo;</p>
+        <small>— Nick Carr, Google review</small>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;Gou Restaurant is an all around 10/10. The cuisine, atmosphere, and music were on point. Dinner with a side of gouyad! Manny took great care of us. It is worth the trip to experience everything for yourself. We will be coming back for more!&rdquo;</p>
+        <small>— Valysha, Google review</small>
       </div>
     </div>
   </div>
