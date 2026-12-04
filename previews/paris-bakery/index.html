@@ -30,13 +30,9 @@
   .facts{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
   .fact{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:999px;font-size:.9rem;color:#fff}
   .fact b{color:#ffd94d}
-  .window-card{background:#fff;border-radius:14px;padding:28px 28px 24px;color:var(--ink);box-shadow:0 10px 30px rgba(10,30,50,.25)}
-  .window-card .wc-title{font-family:Georgia,serif;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:14px}
-  .window-card ul{list-style:none}
-  .window-card li{font-family:Georgia,serif;font-size:1.28rem;padding:9px 0;border-bottom:1px solid var(--line)}
-  .window-card li:last-child{border-bottom:none}
-  .window-card .open-pill{display:inline-block;margin-top:16px;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:4px 16px;font-weight:800;letter-spacing:.22em;font-size:.8rem}
-  .window-card .wc-note{margin-top:12px;color:var(--muted);font-size:.88rem}
+  .hero-photo{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(10,30,50,.25);line-height:0}
+  .hero-photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:50% 0;display:block}
+  .hero-photo figcaption{line-height:1.45;font-size:.88rem;color:var(--muted);padding:10px 14px}
   section{padding:44px 0}
   section.alt{background:var(--paper)}
   h2{font-size:1.9rem;margin-bottom:8px}
@@ -44,7 +40,10 @@
   .about p{max-width:46rem;margin-bottom:14px;font-size:1.05rem}
   .about .taste{font-family:Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--navy-dark)}
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .card .pad{padding:20px}
+  .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .card img.pos-top{object-position:50% 15%}
   .card h3{font-size:1.25rem;margin-bottom:6px}
   .card p{color:var(--muted);font-size:.96rem}
   .card .tag{display:inline-block;background:#fdf3d0;color:#7a5b00;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
@@ -55,6 +54,10 @@
   .item{padding:6px 0}
   .item .name{font-weight:600}
   .item .sizes{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px}
+  .photos figure{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);line-height:0}
+  .photos img{width:100%;height:auto;display:block}
+  .photos figcaption{line-height:1.4;font-size:.9rem;color:var(--muted);padding:10px 14px}
   .chips{display:flex;gap:10px;flex-wrap:wrap}
   .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.93rem}
   .visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -72,6 +75,8 @@
     h1{font-size:2.1rem}
     .hero-grid{grid-template-columns:1fr}
     .cards{grid-template-columns:1fr}
+    .photos{grid-template-columns:1fr}
+    .hero-photo img{aspect-ratio:4/3}
     .menu-grid,.visit{grid-template-columns:1fr}
     .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--navy-dark);padding:10px 14px;gap:10px;z-index:50}
     .callbar a{flex:1;text-align:center;background:#ffd94d;color:#25313a;font-weight:800;padding:12px;border-radius:8px;text-decoration:none}
@@ -102,17 +107,10 @@
         <span class="fact">Independently owned</span>
       </div>
     </div>
-    <div class="window-card">
-      <div class="wc-title">From the shop window</div>
-      <ul>
-        <li>Baked Goods Everyday</li>
-        <li>Coffee &amp; Latte &amp; Frappe</li>
-        <li>Cake &amp; Dessert</li>
-        <li>Fresh Sandwich</li>
-      </ul>
-      <span class="open-pill">OPEN</span>
-      <p class="wc-note">The words on the front windows at 6773 N 5th St.</p>
-    </div>
+    <figure class="hero-photo">
+      <img src="photos/storefront.jpg" alt="The front of Paris Bakery and Deli on North 5th Street, with its lit-up sign, the OPEN sign in the window, and the words Baked Goods Everyday, Coffee &amp; Latte &amp; Frappe, Cake &amp; Dessert and Fresh Sandwich on the glass">
+      <figcaption>The words on the front windows at 6773 N 5th St.</figcaption>
+    </figure>
   </div>
 </div></header>
 
@@ -128,19 +126,27 @@
   <p class="sub">The things they post about most.</p>
   <div class="cards">
     <div class="card">
-      <span class="tag">FROM THEIR INSTAGRAM</span>
-      <h3>Strawberry Shortcake</h3>
-      <p>Covered in whipped cream, with fresh strawberries, kiwi and mandarin on top — the cake in their strawberry shortcake post.</p>
+      <img class="pos-top" src="photos/shortcake.jpg" alt="Paris Bakery and Deli's strawberry shortcake — a whipped-cream cake topped with fresh strawberries, kiwi and mandarin">
+      <div class="pad">
+        <span class="tag">FROM THEIR INSTAGRAM</span>
+        <h3>Strawberry Shortcake</h3>
+        <p>Covered in whipped cream, with fresh strawberries, kiwi and mandarin on top — the cake in their strawberry shortcake post.</p>
+      </div>
     </div>
     <div class="card">
-      <span class="tag">FROM THEIR INSTAGRAM</span>
-      <h3>Coffee Lyonnaise</h3>
-      <p>Coffee, almond flour, and a butter cream filling — their own description of this packaged cookie, from their post.</p>
+      <img src="photos/lyonnaise.jpg" alt="A Coffee Lyonnaise cookie in the bakery's own clear bag, printed with 'Bakery — oven fresh'">
+      <div class="pad">
+        <span class="tag">FROM THEIR INSTAGRAM</span>
+        <h3>Coffee Lyonnaise</h3>
+        <p>Coffee, almond flour, and a butter cream filling — their own description of this packaged cookie, from their post.</p>
+      </div>
     </div>
     <div class="card">
-      <span class="tag">FROM THEIR INSTAGRAM</span>
-      <h3>Red Bean Bingsu</h3>
-      <p>Korean shaved ice with red bean and fruits — their words for it, from their own post.</p>
+      <div class="pad">
+        <span class="tag">FROM THEIR INSTAGRAM</span>
+        <h3>Red Bean Bingsu</h3>
+        <p>Korean shaved ice with red bean and fruits — their words for it, from their own post.</p>
+      </div>
     </div>
   </div>
 </div></section>
@@ -222,7 +228,11 @@
 
 <section class="alt"><div class="wrap">
   <h2>See the food</h2>
-  <p class="sub" style="margin-bottom:16px">The bakery posts its cakes, breads and smoothies on Instagram — that's where the photos live.</p>
+  <p class="sub">Photos from the bakery's own posts — and there's more on their Instagram.</p>
+  <div class="photos">
+    <figure><img src="photos/banana-bread.jpg" alt="Two of Paris Bakery and Deli's banana breads, baked in the shape of bananas, on a marble plate"><figcaption>Banana bread — baked in the shape of bananas.</figcaption></figure>
+    <figure><img src="photos/smoothies.jpg" alt="The bakery's smoothie poster: six real fruit smoothies — strawberry, mango, banana, blueberry, pineapple and peach"><figcaption>Their smoothie poster: "Every day fresh, real fruit smoothies."</figcaption></figure>
+  </div>
   <a class="btn" href="https://www.instagram.com/parisbakerydeli.philly" style="background:var(--navy);color:#fff">@parisbakerydeli.philly on Instagram</a>
 </div></section>
 
