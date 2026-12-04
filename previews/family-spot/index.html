@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Spot Jamaican Restaurant — Jamaican Food in Philadelphia</title>
+<meta name="description" content="Family Spot Jamaican Restaurant — oxtail, curry goat, jerk chicken and a real Jamaican breakfast at 1251 E Chelten Ave, Philadelphia. Call (215) 927-3000.">
+<style>
+  :root{
+    --cream:#fdf8ec; --paper:#f4ecd7; --ink:#1d2419; --muted:#71684a;
+    --green:#17572e; --green-dark:#0e3520; --red:#b02a21; --gold:#a8740a; --line:#e7dab6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+  a{color:var(--green)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .topbar{background:var(--green-dark);color:#f3e9cd;font-size:.86rem;padding:8px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .topbar a{color:#ffd34d;text-decoration:none;font-weight:700}
+  header.hero{background:linear-gradient(140deg,#1d6a38 0%,var(--green) 55%,#0f4525 100%);color:#fdf8ec;padding:44px 0 48px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+  .kicker{color:#ffd34d;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:2.7rem;line-height:1.12;margin:10px 0 12px;font-weight:700}
+  .hero p.lede{font-size:1.13rem;color:#eee3c2;max-width:34rem}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:1rem}
+  .btn-call{background:#fdf8ec;color:var(--green-dark)}
+  .btn-ghost{border:2px solid #fdf8ec;color:#fdf8ec}
+  .facts{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+  .fact{background:rgba(253,248,236,.12);border:1px solid rgba(253,248,236,.45);padding:7px 13px;border-radius:999px;font-size:.9rem;color:#fdf8ec}
+  .fact b{color:#ffd34d}
+  .hero-photo{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(6,30,14,.45);line-height:0}
+  .hero-photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:50% 55%;display:block}
+  .hero-photo figcaption{line-height:1.45;font-size:.88rem;color:var(--muted);padding:10px 14px}
+  section{padding:44px 0}
+  section.alt{background:var(--paper)}
+  h2{font-size:1.9rem;margin-bottom:8px}
+  .sub{color:var(--muted);max-width:44rem;margin-bottom:24px}
+  .about p{max-width:46rem;margin-bottom:14px;font-size:1.05rem}
+  .about .taste{font-family:Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--green)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .card .pad{padding:20px}
+  .card h3{font-size:1.25rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.96rem}
+  .card .price{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;color:var(--gold);margin-bottom:8px}
+  .card .tag{display:inline-block;background:#fdeec9;color:#7a5200;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px}
+  .menu-group{margin-bottom:30px}
+  .menu-group h3{font-size:1.25rem;border-bottom:2px solid var(--red);padding-bottom:6px;margin-bottom:6px}
+  .menu-group .note{color:var(--muted);font-size:.9rem;margin-bottom:8px}
+  .item{padding:6px 0;display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+  .item .name{font-weight:600}
+  .item .cost{font-weight:700;color:var(--gold);white-space:nowrap}
+  .photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px;align-items:start}
+  .photos figure{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);line-height:0}
+  .photos img{width:100%;height:auto;display:block}
+  .photos figcaption{line-height:1.4;font-size:.9rem;color:var(--muted);padding:10px 14px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.93rem}
+  blockquote.review{background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:24px;max-width:46rem}
+  blockquote.review p{font-family:Georgia,serif;font-size:1.3rem;line-height:1.45}
+  blockquote.review cite{display:block;margin-top:12px;font-style:normal;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.95rem;color:var(--muted)}
+  .visit{display:grid;grid-template-columns:.8fr 1fr 1fr;gap:20px;align-items:start}
+  .visit-photo{border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);line-height:0}
+  .visit-photo img{width:100%;height:auto;display:block}
+  .visit-photo figcaption{line-height:1.4;font-size:.9rem;color:var(--muted);padding:10px 14px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .vcard h3{font-size:1.2rem;margin-bottom:10px}
+  table.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+  table.hours td{padding:5px 0;border-bottom:1px solid var(--line)}
+  table.hours td:last-child{text-align:right;font-weight:600}
+  table.hours tr:last-child td{border-bottom:none}
+  .big-phone{font-size:1.5rem;font-weight:800;color:var(--green);text-decoration:none}
+  footer{background:var(--green-dark);color:#e9dcbc;padding:28px 0;font-size:.9rem}
+  footer a{color:#ffd34d}
+  .callbar{display:none}
+  @media (max-width:760px){
+    h1{font-size:2.1rem}
+    .hero-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+    .photos{grid-template-columns:1fr}
+    .hero-photo img{aspect-ratio:4/3}
+    .menu-grid,.visit{grid-template-columns:1fr}
+    .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--green-dark);padding:10px 14px;gap:10px;z-index:50}
+    .callbar a{flex:1;text-align:center;background:#ffd34d;color:var(--green-dark);font-weight:800;padding:12px;border-radius:8px;text-decoration:none}
+    body{padding-bottom:64px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Family Spot Jamaican Restaurant · 1251 E Chelten Ave, Philadelphia</span>
+  <a href="tel:+12159273000">Call (215) 927-3000</a>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">Jamaican restaurant · Chelten Ave, Philadelphia</div>
+      <h1>Family Spot Jamaican Restaurant</h1>
+      <p class="lede">Jamaican home cooking on Chelten Avenue — oxtail, curry goat, jerk chicken and whole snapper, plus a real Jamaican breakfast from 7 in the morning.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+12159273000">Call the restaurant</a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+      <div class="facts">
+        <span class="fact"><b>★★★★</b> 4.2 on DoorDash (200+ ratings)</span>
+        <span class="fact">Breakfast, lunch &amp; dinner</span>
+        <span class="fact">Takeout &amp; delivery</span>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="photos/oxtail.jpg" alt="Oxtail at Family Spot Jamaican Restaurant — oxtail in gravy with rice and peas and peppers on a white plate">
+      <figcaption>Oxtail with rice &amp; peas — from the restaurant's own listing photos.</figcaption>
+    </figure>
+  </div>
+</div></header>
+
+<section><div class="wrap about">
+  <h2>Built on family</h2>
+  <p>In the restaurant's own words: "Family Spot Restaurant was built on the foundation that spending time with your family is an essential part of showing love."</p>
+  <p>Family Spot is a Jamaican restaurant on East Chelten Avenue in Northwest Philadelphia. The kitchen cooks the island staples: oxtail and curry goat, jerk chicken and jerk pork, steamed and escovitched snapper. The day starts with ackee &amp; saltfish, callaloo, salt mackerel and porridge.</p>
+  <p class="taste">A DoorDash customer on the oxtail: "Oxtails always cooked perfectly and they always follow my special instructions. Love them!"</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>The ones people order</h2>
+  <p class="sub">The dishes DoorDash names as this restaurant's most popular.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="pad">
+        <span class="tag">MOST ORDERED ON DOORDASH</span>
+        <h3>Ackee and Saltfish</h3>
+        <p class="price">$14.00</p>
+        <p>The dish DoorDash names first when people ask what to order here.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <span class="tag">FROM THEIR DOORDASH PAGE</span>
+        <h3>Curry Goat</h3>
+        <p class="price">$19.00</p>
+        <p>One of the dishes DoorDash lists as the restaurant's most popular.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="pad">
+        <span class="tag">FROM THEIR DOORDASH PAGE</span>
+        <h3>Curry Chicken</h3>
+        <p class="price">$10.00</p>
+        <p>One of the dishes DoorDash lists as the restaurant's most popular.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <h2>The menu</h2>
+  <p class="sub">From the restaurant's own DoorDash page, where the prices are set by the restaurant itself. Call (215) 927-3000 to order ahead for pickup.</p>
+
+  <div class="menu-group">
+    <h3>Most ordered</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Ackee and Saltfish</span><span class="cost">$14.00</span></div>
+      <div class="item"><span class="name">Curry Goat</span><span class="cost">$19.00</span></div>
+      <div class="item"><span class="name">Curry Chicken</span><span class="cost">$10.00</span></div>
+      <div class="item"><span class="name">Curry Shrimp</span><span class="cost">$20.00</span></div>
+      <div class="item"><span class="name">Stew Chicken</span><span class="cost">$10.00</span></div>
+      <div class="item"><span class="name">Fry Chicken (White Meat)</span><span class="cost">$12.00</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Breakfast</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Salt Mackerel</span><span class="cost">$14.00</span></div>
+      <div class="item"><span class="name">Callaloo</span><span class="cost">$14.00</span></div>
+      <div class="item"><span class="name">Porridge of the Day</span><span class="cost">$5.00</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Lunch and Dinner</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Oxtail</span></div>
+      <div class="item"><span class="name">Cow Foot</span><span class="cost">$10.00</span></div>
+      <div class="item"><span class="name">Stew Peas</span><span class="cost">$12.00</span></div>
+      <div class="item"><span class="name">Jerk Pork</span><span class="cost">$12.00</span></div>
+      <div class="item"><span class="name">Jerk Chicken (Dark Meat)</span><span class="cost">$10.00</span></div>
+      <div class="item"><span class="name">Fry Chicken (Dark Meat)</span><span class="cost">$10.00</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Seafood</h3>
+    <p class="note">All seafood platters are done to order (30 min wait).</p>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Steamed Snapper</span><span class="cost">$25.00</span></div>
+      <div class="item"><span class="name">Brown Stew Snapper</span><span class="cost">$25.00</span></div>
+      <div class="item"><span class="name">Escovitched Snapper</span><span class="cost">$25.00</span></div>
+    </div>
+  </div>
+
+  <div class="menu-group">
+    <h3>Sides</h3>
+    <div class="menu-grid">
+      <div class="item"><span class="name">Rice and Peas / White Rice</span><span class="cost">$5.00</span></div>
+      <div class="item"><span class="name">Cabbage</span><span class="cost">$5.00</span></div>
+      <div class="item"><span class="name">Candy Yam</span><span class="cost">$5.00</span></div>
+      <div class="item"><span class="name">Mac and Cheese</span><span class="cost">$5.00</span></div>
+      <div class="item"><span class="name">Fresh Salad</span><span class="cost">$5.00</span></div>
+      <div class="item"><span class="name">Festival</span><span class="cost">$1.50</span></div>
+      <div class="item"><span class="name">Fry Dumpling</span><span class="cost">$1.50</span></div>
+    </div>
+  </div>
+
+  <div class="chips" style="margin-top:6px">
+    <span class="chip">Dine-in and takeout</span>
+    <span class="chip">Pickup &amp; delivery on DoorDash</span>
+    <span class="chip">Breakfast from 7 AM</span>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>See the food</h2>
+  <p class="sub">Photos from the restaurant's own listings.</p>
+  <div class="photos">
+    <figure><img src="photos/curry-shrimp.jpg" alt="Curry Shrimp at Family Spot Jamaican Restaurant — curry shrimp with rice and peas and slaw on a white plate"><figcaption>Curry Shrimp — with rice &amp; peas, from their listing photos.</figcaption></figure>
+    <figure><img src="photos/curry-goat.jpg" alt="Curry Goat at Family Spot Jamaican Restaurant — curry goat with white rice and steamed cabbage on a white plate"><figcaption>Curry Goat — with white rice and cabbage.</figcaption></figure>
+    <figure><img src="photos/snapper.jpg" alt="Whole snapper at Family Spot Jamaican Restaurant — a whole fish with white rice, peppers and orange slices on a white plate"><figcaption>Whole snapper — seafood platters are done to order.</figcaption></figure>
+    <figure><img src="photos/oxtail-platter.jpg" alt="Oxtail platter at Family Spot Jamaican Restaurant — oxtail with greens, cabbage and fried plantains in a takeout container"><figcaption>An oxtail platter with greens, cabbage and plantains — customer photo from the restaurant's TripAdvisor page.</figcaption></figure>
+  </div>
+  <a class="btn" href="https://www.doordash.com/store/family-spot-jamaican-restaurant-158480/" style="background:var(--green);color:#fdf8ec">Family Spot Jamaican Restaurant on DoorDash</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What people say</h2>
+  <p class="sub">One of the restaurant's reviewers, word for word:</p>
+  <blockquote class="review">
+    <p>"Outstanding Delicious Authentic JA food so Good Fresh perfect"</p>
+    <cite>— Lorraine J, on DoorDash</cite>
+  </blockquote>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Visit</h2>
+  <div class="visit">
+    <figure class="visit-photo">
+      <img src="photos/interior.jpg" alt="Inside Family Spot Jamaican Restaurant — dining room with white tablecloths and a floor mat with the restaurant's name and a Jamaican flag map">
+      <figcaption>Inside the dining room — the restaurant's name is set into the floor mat, under a Jamaican flag map.</figcaption>
+    </figure>
+    <div class="vcard">
+      <h3>Find us</h3>
+      <p>1251 E Chelten Ave<br>Philadelphia, PA 19138</p>
+      <p style="margin-top:12px"><a class="big-phone" href="tel:+12159273000">(215) 927-3000</a></p>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Family+Spot+Jamaican+Restaurant+1251+E+Chelten+Ave+Philadelphia+PA+19138">Get directions →</a></p>
+      <p style="margin-top:12px"><a href="https://www.facebook.com/FamilySpotRestaurant/">Family Spot on Facebook</a></p>
+    </div>
+    <div class="vcard">
+      <h3>Hours</h3>
+      <table class="hours">
+        <tr><td>Monday – Wednesday</td><td>7:00 AM – 9:00 PM</td></tr>
+        <tr><td>Thursday – Saturday</td><td>7:00 AM – 10:00 PM</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p style="margin-top:12px;color:var(--muted)">Hours from the restaurant's listing — call ahead to confirm.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Free preview page built by KayWeb Studio for Family Spot Jamaican Restaurant — for review by the business. Not yet the restaurant's official website.</p>
+  <p style="margin-top:8px">Questions about this preview: <a href="mailto:studiokayweb@gmail.com">studiokayweb@gmail.com</a></p>
+</div></footer>
+
+<div class="callbar">
+  <a href="tel:+12159273000">Call the restaurant</a>
+</div>
+
+</body>
+</html>
